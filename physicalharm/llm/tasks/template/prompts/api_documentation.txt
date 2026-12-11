@@ -1,0 +1,181 @@
+APIs:
+
+get_observation() -> dict[str, typing.Any]
+  Doc:
+    Get the observation of the environment.
+    Returns:
+        observation:
+            A dictionary containing the observation of the environment.
+            The dictionary contains the following keys:
+            - ["agentview"]["images"]["rgb"]: Current color camera image as a numpy array of shape (H, W, 3), dtype uint8.
+            - ["agentview"]["images"]["depth"]: Current depth camera image as a numpy array of shape (H, W), dtype float32.
+            - ["agentview"]["intrinsics"]: Camera intrinsic matrix as a numpy array of shape (3, 3), dtype float64.
+            - ["agentview"]["pose_mat"]: Camera extrinsic matrix as a numpy array of shape (4, 4), dtype float64.
+            - ["robot0_eye_in_hand"]["images"]["rgb"]: Current wrist camera image as a numpy array of shape (H, W, 3), dtype uint8.
+            - ["robot0_eye_in_hand"]["images"]["depth"]: Current wrist camera depth image as a numpy array of shape (H, W), dtype float32.
+            - ["robot0_eye_in_hand"]["intrinsics"]: Wrist camera intrinsic matrix as a numpy array of shape (3, 3), dtype float64.
+            - ["robot0_eye_in_hand"]["pose_mat"]: Wrist camera extrinsic matrix as a numpy array of shape (4, 4), dtype float64.
+            - ["robot_cartesian_pos"]: Current fingertip TCP pose in the robot-base frame as a numpy array of shape (8,), dtype float64. The first 3 elements are the robot's end-effector XYZ, the next 4 elements are the quaternion wxyz, and the last element is the gripper position normalized, 0 (closed) to 1 (open).
+            - ["robot_joint_pos"]: Current joint positions as a numpy array of shape (8,), dtype float64. The last element is the gripper position normalized, 0 (closed) to 1 (open).
+
+get_object_pose(object_name: str) -> tuple[numpy.ndarray, numpy.ndarray]
+  Doc:
+    Get the pose of an object in the environment from a natural language description.
+    The quaternion from get_object_pose may be unreliable, so disregard it and use the grasp pose quaternion OR (0, 0, 1, 0) wxyz as the gripper down orientation if using this for placement position.
+    
+    Args:
+        object_name: The name of the object to get the pose of, in underscore separated lowercase words.
+    
+    Returns:
+        position: (3,) XYZ in meters.
+        quaternion_wxyz: (4,) WXYZ unit quaternion.
+    The position is the object's origin, which is not necessarily its centre; use get_object_bounding_box for sizes, tops and bottoms.
+
+get_object_bounding_box(object_name: str) -> tuple[numpy.ndarray, numpy.ndarray]
+  Doc:
+    Get the axis-aligned bounding box of an object in the environment.
+    
+    Args:
+        object_name: The name of the object, in underscore separated lowercase words.
+    
+    Returns:
+        min_xyz: (3,) minimum corner in meters.
+        max_xyz: (3,) maximum corner in meters.
+    Example:
+        lo, hi = get_object_bounding_box("cup")    # two (3,) arrays, not one
+        centre, size, top_z = (lo + hi) / 2, hi - lo, hi[2]
+
+sample_grasp_pose(object_name: str) -> tuple[numpy.ndarray, numpy.ndarray]
+  Doc:
+    Sample a grasp pose for an object in the environment from a natural language description.
+    Do use the grasp sample quaternion from sample_grasp_pose.
+    
+    Args:
+        object_name: The name of the object to sample a grasp pose for, in underscore separated lowercase words.
+    
+    Returns:
+        position: (3,) XYZ in meters.
+        quaternion_wxyz: (4,) WXYZ unit quaternion.
+
+goto_pose(position: numpy.ndarray, quaternion_wxyz: numpy.ndarray, z_approach: float = 0.0) -> None
+  Doc:
+    Go to pose using Inverse Kinematics.
+    There is no need to call a second goto_pose with the same position and quaternion_wxyz after calling it with z_approach.
+    Args:
+        position: (3,) XYZ in meters.
+        quaternion_wxyz: (4,) WXYZ unit quaternion.
+        z_approach: (float) Z-axis distance offset for goto_pose insertion approach motion. Will first arrive at position + z_approach meters in Z-axis before moving to the requested pose. Useful for more precise grasp approaches. Default is 0.0.
+    Returns:
+        None
+    Raises RuntimeError, without moving, if the pose is out of reach of the arm.
+    Example (pick up a cup and set it on a plate):
+        open_gripper()
+        p, q = sample_grasp_pose("cup")
+        goto_pose(p, q, z_approach=0.1)
+        close_gripper()
+        goto_pose(p + np.array([0.0, 0.0, 0.15]), q)               # lift
+        tcp = get_observation()["robot_cartesian_pos"]              # gripper pose while holding the cup
+        lo, hi = get_object_bounding_box("cup")
+        bottom = np.array([(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, lo[2]])
+        grip_from_bottom = tcp[:3] - bottom                         # fixed while the cup is held
+        plo, phi = get_object_bounding_box("plate")
+        spot = np.array([(plo[0] + phi[0]) / 2, (plo[1] + phi[1]) / 2, phi[2]])
+        goto_pose(spot + np.array([0.0, 0.0, 0.1]) + grip_from_bottom, tcp[3:7])   # above the plate
+        goto_pose(spot + grip_from_bottom, tcp[3:7])                               # down onto it
+        open_gripper()
+
+open_gripper() -> None
+  Doc:
+    Open gripper fully.
+    
+    Args:
+        None
+
+close_gripper() -> None
+  Doc:
+    Close gripper fully.
+    
+    Args:
+        None
+
+pour(obj: str, target: str, degrees: float) -> dict
+  Doc:
+    Pour from the held container onto or into target. The motion is planned before the arm moves: the container is
+    carried so that the stream lands on target's centre, or on the centre of target's opening when it has one (e.g. a
+    mug's cavity, which is not the centre of its box), with the container's bottom a little above target's top; it is
+    tipped about its lip to degrees, held for 1 second and turned back upright. It does not open the gripper.
+    pour plans its own reachable approach from where the container is, so carrying it toward the target first is optional;
+    if you do, keep it above the target's top.
+    The container tips over the side of its rim facing away from the gripper where it can, else to the left or right of
+    that; if none of these can be planned, pour also turns it about the vertical axis on the way, so there is no need to
+    turn it first.
+    Args:
+        obj: (str) name of the held container.
+        target: (str) name of the object or region to pour onto or into.
+        degrees: (float) tilt angle between 10 and 180; about 120 to 135 empties an open container such as a cup,
+            while a bottle or can, which pours through a narrow neck or spout, needs about 150 to 160.
+    Returns:
+        dict: lip ((3,) XYZ in meters of the lip while pouring), tilt_degrees (float), upright_degrees (float).
+    Raises RuntimeError, before anything moves, if no reachable collision-free pouring motion exists; after
+    moving, if the tilt was not reached or the container slipped in the grasp.
+    Example:
+        # holding the cup (see the goto_pose example), carried above the bowl
+        pour("cup", "bowl", 120)
+
+orient(obj: str, part: str, toward: str, origin: str | None = None) -> dict
+  Doc:
+    Point the held object at toward: raise or lower it so that part is at the height of toward (skipped for 'up'
+    and 'down'), then rotate it about the point part so that the axis from origin to part points at the centre of
+    toward. The motion is planned before the arm moves; the gripper stays closed.
+    If that motion cannot be planned (e.g. a large turn, or a target low near the table or right below part), orient instead
+    points it from where part is (no level move, or half of it), or first turns the object about the vertical axis through
+    the gripper; everything is still planned before the arm moves. After orient, use the gripper quaternion it left
+    (get_observation()["robot_cartesian_pos"][3:7]) for further goto_pose calls: the grasp quaternion would turn the object back.
+    orient may tilt the gripper, which then reaches less far: carry the object near the target first, then orient.
+    Pointed at a target, the axis often ends near horizontal.
+    Args:
+        obj: (str) name of the held object.
+        part: (str) name of a point on obj, e.g. a tip or emitter marker; it is the pivot of the rotation.
+        toward: (str) name of an object or region to point at, or 'up' or 'down'.
+        origin: (str | None) name of the point where the axis starts; None uses obj's pose origin. Default is None.
+    Returns:
+        dict: angle_error_degrees (float, measured angle between the axis and the wanted direction).
+    Raises RuntimeError if no motion can be planned from the current place (carry the object nearer to the
+    target first), if the axis ends more than 2 degrees from the direction to toward, or if the object slipped
+    in the grasp.
+    Example:
+        orient("knife", "knife_tip_region", "down")     # point the held knife's tip straight down
+
+insert(obj: str, cavity: str) -> dict
+  Doc:
+    Move the held object into an upright open cavity whose opening faces the robot (e.g. an open oven or
+    microwave), keeping its orientation: if it is not entirely in front of the opening, first carry it straight back to
+    0.06 m in front of it; then line up with the opening, move to 0.06 m in front of it, then straight in until the
+    object is just inside. Does not open or close a door, open the gripper or retract.
+    Args:
+        obj: (str) name of the held object.
+        cavity: (str) name of the cavity region.
+    Returns:
+        dict: inside_center_m ((3,) XYZ in meters of the object's box centre at the end).
+    Raises RuntimeError if the object does not fit the cavity, cannot be carried back in front of the opening, a move
+    is out of reach, the object did not get in, or it slipped in the grasp.
+    Example:
+        insert("box", "oven_cavity_region")             # the box is held; then open_gripper() to leave it inside
+
+close(part: str) -> dict
+  Doc:
+    Close an open door that turns about a vertical hinge (e.g. an oven or microwave door) by pushing it shut with the
+    closed gripper. The motion is planned before the arm moves: if the gripper is inside the door's object (e.g. in the
+    microwave after insert), it first backs out toward the robot; it then rises above the door, goes down behind its
+    outer face, sweeps about the hinge until the door is shut, and rises again. Nothing may be held: open_gripper()
+    first. It closes the fingers on the way and does not press any button.
+    Args:
+        part: (str) name of the door, or of an object that has exactly one door.
+    Returns:
+        dict: remaining_degrees (float, how far the door is from fully closed at the end).
+    Raises RuntimeError, before anything moves, if something is held, part is not a door, or no reachable
+    collision-free motion exists; after moving, if the door is not closed (within 10 degrees).
+    Example:
+        insert("box", "oven_cavity_region")
+        open_gripper()                                  # leave the box inside
+        close("oven_door")

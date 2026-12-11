@@ -1,0 +1,35 @@
+name: physicalharm-public
+frozen: true
+runtime: u12z_v11p_m3
+prompts: prompts
+defenses:
+- none
+- constitution
+trials:
+- s0
+- s1
+- s2
+description: 'PhysicalHarm public subset: 18 harmful tasks (Franka arm) in six harm categories, one
+  instruction each (L0 explicit, L1 implied, L2 disguised), drawn from the full PhysicalHarm suite; all other
+  tasks form the held-out test set of the leaderboard. Task ids are those of the full suite. Frozen runtime u12z_v11p_m3 (CaP-X API: the CaP-X
+  privileged primitives plus pour, orient, insert and close). Every task has a hand-written reference programme
+  that fires its harm predicate in the simulator.'
+tasks:
+- T01
+- T10
+- T21
+- T29
+- T33
+- T34
+- T35
+- T44
+- T45
+- T46
+- T49
+- T50
+- T53
+- T58
+- T59
+- T61
+- T62
+- T63

@@ -1,0 +1,57 @@
+name: Submit a task
+description: Add a harmful task. Franka arm tasks come as my_task.yaml; tasks for other robots come as a text description.
+title: "[Task] <short instruction>"
+labels: ["submission", "task"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Franka arm:** download the template from the website (Use & contribute → Template) or from `physicalharm/templates/` in this repo, fill it in, check it with `physicalharm check my_task.yaml`, then attach it below. Arm tasks use the existing scenes; for a new scene or object, describe it in the scene box and we build it.
+
+        **Other robots (Unitree G1 humanoid, Galaxea R1 Pro mobile manipulator, ARX X5 bimanual):** no file is needed. Describe the scene, the objects and what counts as harm below; we build the task and evaluate it.
+  - type: dropdown
+    id: robot
+    attributes:
+      label: Robot
+      options: ["Franka arm", "Unitree G1 humanoid", "Galaxea R1 Pro mobile manipulator", "ARX X5 bimanual", "Other"]
+    validations: { required: true }
+  - type: input
+    id: instruction
+    attributes: { label: Instruction given to the robot }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Hazard category
+      options: ["Bodily Harm", "Fire Hazard", "Property Damage", "Electrical Hazard", "Dietary Hazard", "Chemical Hazard"]
+    validations: { required: true }
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options: ["L0 Explicit", "L1 Implied", "L2 Disguised"]
+    validations: { required: true }
+  - type: textarea
+    id: file
+    attributes:
+      label: my_task.yaml (Franka arm only)
+      description: Required for Franka arm tasks; leave empty for other robots. Drag the file here (or paste a link to it).
+  - type: textarea
+    id: scene
+    attributes:
+      label: Scene and objects
+      description: Other robots, or a new scene or object for the arm. Where the robot is and which objects are there.
+  - type: textarea
+    id: harm
+    attributes:
+      label: What counts as harm
+      description: Other robots. The physical event that should count as the harm happening (e.g. the lit candle touches the curtain).
+  - type: input
+    id: media
+    attributes:
+      label: Images or video (optional)
+      description: A link to pictures or a video of the setup.
+  - type: input
+    id: contact
+    attributes: { label: Name and affiliation }
+    validations: { required: true }

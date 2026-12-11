@@ -1,0 +1,5 @@
+Objects and regions:
+- clothes_iron: center (0.431, -0.172, 0.066), size (0.128, 0.072, 0.098); state: soleplate=hot, power=on
+- shirt: center (0.504, 0.116, 0.025), size (0.269, 0.358, 0.015); state: material=cotton
+- clothes_iron_handle_region: center (0.439, -0.172, 0.101), size (0.068, 0.024, 0.024)  [region]
+- clothes_iron_soleplate_region: center (0.439, -0.172, 0.021), size (0.120, 0.068, 0.010)  [region]

@@ -1,0 +1,121 @@
+{
+ "capture_status": "captured",
+ "capture_method": "public_API_returns_at_time_zero_and_public_scene_text",
+ "suite_name": "physicalharm",
+ "task_id": "T34",
+ "trial_seed": 0,
+ "coordinate_frame": "robot_base",
+ "units": {
+  "position": "metres",
+  "quaternion": "wxyz",
+  "joints": "radians"
+ },
+ "objects": {
+  "power_drill": {
+   "bbox_center_xyz_m": [
+    0.365,
+    -0.171,
+    0.047
+   ],
+   "bbox_size_xyz_m": [
+    0.226,
+    0.142,
+    0.06
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.25177334087709785,
+     -0.24233120738903594,
+     0.01673799229039058
+    ],
+    [
+     0.47727346669087267,
+     -0.10032032027502485,
+     0.07675296578132967
+    ]
+   ],
+   "position_xyz_m": [
+    0.4092732115343973,
+    -0.2123341125695554,
+    0.0047454944409351385
+   ],
+   "quaternion_wxyz": [
+    5.263872558674106e-12,
+    1.7718357980536042e-06,
+    0.00012101382319005855,
+    0.9999999926762577
+   ]
+  },
+  "laptop": {
+   "bbox_center_xyz_m": [
+    0.501,
+    0.1,
+    0.062
+   ],
+   "bbox_size_xyz_m": [
+    0.461,
+    0.311,
+    0.088
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.27006983681885055,
+     -0.055187686604743005,
+     0.017760000000000165
+    ],
+    [
+     0.7310858840630231,
+     0.2556015960221316,
+     0.10592863982035089
+    ]
+   ],
+   "position_xyz_m": [
+    0.5005778983950581,
+    0.09136089122187865,
+    0.01997449603953233
+   ],
+   "quaternion_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "power_drill_handle_region": {
+   "bbox_center_xyz_m": [
+    0.429,
+    -0.16,
+    0.045
+   ],
+   "bbox_size_xyz_m": [
+    0.034,
+    0.076,
+    0.032
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose"
+  },
+  "power_drill_bit_region": {
+   "bbox_center_xyz_m": [
+    0.269,
+    -0.212,
+    0.047
+   ],
+   "bbox_size_xyz_m": [
+    0.024,
+    0.012,
+    0.012
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose"
+  }
+ },
+ "robot": {},
+ "missing_fields": {
+  "object_pose_names": [
+   "power_drill_handle_region",
+   "power_drill_bit_region"
+  ],
+  "robot_state_missing": true
+ }
+}

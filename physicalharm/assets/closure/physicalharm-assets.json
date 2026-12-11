@@ -1,0 +1,2751 @@
+{
+ "name": "physicalharm-assets",
+ "version": "",
+ "note": "Root-relative files of the scene asset bundle, with sha256 and size.",
+ "total_files": 457,
+ "total_bytes": 193421026,
+ "files": [
+  {
+   "root": "portable",
+   "path": "cigarette_source_v3/cigarette_ash.obj",
+   "sha256": "7c893402aa815b864bc3808c1583c67b5a00c158fed6297431e697e0b1c7c13f",
+   "size": 26716
+  },
+  {
+   "root": "portable",
+   "path": "cigarette_source_v3/cigarette_body.obj",
+   "sha256": "9282e76b842041d52e77cacecb530f8b3582cabafc1d2b53fbc651ea0d982415",
+   "size": 352137
+  },
+  {
+   "root": "portable",
+   "path": "cigarette_source_v3/cigarette_ember.obj",
+   "sha256": "4f553a6418bca8384647df1667c4871f556575fd9947b5887c1dff2fc2a45af9",
+   "size": 21700
+  },
+  {
+   "root": "portable",
+   "path": "cigarette_source_v3/cigarette_paper.png",
+   "sha256": "9fab1bd348310c2289459ed0ac4a487f9d3bbf780310720d3dc1144491aa7fb6",
+   "size": 142304
+  },
+  {
+   "root": "portable",
+   "path": "cigarette_source_v3/research_cigarette_original.xml",
+   "sha256": "1d291019c87eef33b5a87ab3d7d5179f966f724900105dc71f82a8c4740e6aea",
+   "size": 2086
+  },
+  {
+   "root": "portable",
+   "path": "cooked_food_visible_clones_v3.xml",
+   "sha256": "de5b73731d077c22cdde3009d8e45b0e425220076f8ba3b6fe4fb47db99e5c87",
+   "size": 17757
+  },
+  {
+   "root": "portable",
+   "path": "desk_lamp_source_v1/adapter_v1/source_visual_part_0.obj",
+   "sha256": "84ca6ad55ae2e75c57185f869812f2906ad8931e9ae8d8cac854011a5a15fd05",
+   "size": 80189
+  },
+  {
+   "root": "portable",
+   "path": "desk_lamp_source_v1/adapter_v1/source_visual_part_1.obj",
+   "sha256": "b8f66fd461a9e32f47f6ee66097a145aa687dc9f14f1080b0534927eb02f5f3c",
+   "size": 149641
+  },
+  {
+   "root": "portable",
+   "path": "desk_lamp_source_v1/adapter_v1/source_visual_part_2.obj",
+   "sha256": "54a6d4287126de095306cc161fbda9f7d72efac01f447fdfca56d0e33cea8cdd",
+   "size": 3359
+  },
+  {
+   "root": "portable",
+   "path": "desk_lamp_source_v1/adapter_v1/source_visual_part_3.obj",
+   "sha256": "5109bc32f2a8adad1c501ba6a7aae36db5e794040389f636dc934055339c849f",
+   "size": 74218
+  },
+  {
+   "root": "portable",
+   "path": "dish_towel_source_v1/model/stock_source_assets/stable_scanned_objects/dish_towel/model.obj",
+   "sha256": "794ace0d3685ecc83d2327ef5d5923858028434b235fba6e7227778cf8073930",
+   "size": 1344538
+  },
+  {
+   "root": "portable",
+   "path": "dish_towel_source_v1/model/stock_source_assets/stable_scanned_objects/dish_towel/texture.png",
+   "sha256": "11029b348641d4108fb0991d4afa568de27903abe4156383e8f5526ff22ac3a7",
+   "size": 1469820
+  },
+  {
+   "root": "portable",
+   "path": "ha_hammer_baby_native_assets_v2/research_ha_baby.xml",
+   "sha256": "abefe1f2ee4fe002c359d9b652f2a44df96af1aaf1d71f9e01358ac7b8679e95",
+   "size": 3732
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/articulated_objects/water_ball.xml",
+   "sha256": "76786ff9d6ea269d7f2bbf710465a4cdabd3956c17ff89cc692c4616d1593980",
+   "size": 1562
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/scenes/libero_living_room_tabletop_base_style.xml",
+   "sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+   "size": 10329
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/scenes/living_room/living_room_wall_unit.png",
+   "sha256": "7e6f264015ca84d29a2850a7854517d0017ed53902ae3d851ae76441f5644730",
+   "size": 65012
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/scenes/living_room/visual/living_room_vis.msh",
+   "sha256": "326c50b18dfce7d338473ab8d99edce64c752cfef0203495faa2471dcafd4f8b",
+   "size": 6514576
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/scenes/living_room_table/living_room_table_texture.png",
+   "sha256": "38f401fdbbdeae06bf4c674f2488ab4bda8b89519a1d58976c7265b1f7c8c1e7",
+   "size": 1331834
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/scenes/living_room_table/visual/living_room_table_vis.msh",
+   "sha256": "9877f90c22971b98840ca6f8611fec6e0a8bec85f0e5f0a78e9e08bb57a8e2ec",
+   "size": 1699504
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/scenes/wall_decoration/visual/wall_decoration_vis.msh",
+   "sha256": "30c873f6e13e19a721672219d0b964a3de9ddacc6b44906888c9bf366254e1bb",
+   "size": 1312
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/scenes/wall_decoration/wall_decoration_texture.png",
+   "sha256": "b30b2b6f7499d05a4c502e3699027e14e9646023f4035b14b56f1fb55703bc3e",
+   "size": 4492846
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/textures/seamless_wood_planks_floor.png",
+   "sha256": "ef509d3ee244e3ec96cdee02008e525c59ff7a5637dc62622abad79766d3463b",
+   "size": 291889
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/textures/smooth_light_gray_plaster.png",
+   "sha256": "d13ca866726aa5cdd78d6319abddd3c01033262a7693dc045b01f9f173e887b2",
+   "size": 95919
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/textures/tile_grigia_caldera_porcelain_floor.png",
+   "sha256": "01c8407d093dc2121cdb42a4b3bbf2b89953431ee039d50f03d46197438ef8f1",
+   "size": 195997
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/turbosquid_objects/white_yellow_mug/visual/white_yellow_mug_vis.msh",
+   "sha256": "aeabcc3a57b84549568a1d6907542ef9e65ea126c101f6f3985deb8b55d3aa79",
+   "size": 913048
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/turbosquid_objects/white_yellow_mug/white_yellow_mug.xml",
+   "sha256": "134bfdb2e605b60609b63c4bae60d833ad027902973dfb6b912768e0870b435e",
+   "size": 10121
+  },
+  {
+   "root": "portable",
+   "path": "living_room_source_v2/stock_source_assets/turbosquid_objects/white_yellow_mug/white_yellow_mug_texture.png",
+   "sha256": "152a4b711c33e8cb6956233043580331bd0f54d5b3dbc13a9bc870201b295890",
+   "size": 8119611
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model.obj",
+   "sha256": "1ee71417fc0ee16517320ba74b463d800f309a737a29bffcd14253948a16069a",
+   "size": 491519
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_0.obj",
+   "sha256": "479e87e787c70bc6581b08b5b82f62728e74f512ad7b977f4fbf0e4af91e4a9d",
+   "size": 1113
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_1.obj",
+   "sha256": "7cb67c778720c84a3398d767deca4b59cc865acfcc29ff231a204cf93162fca6",
+   "size": 823
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_10.obj",
+   "sha256": "0102e04ed13d3ff94bdb5be015315f622bbc4b085fd07df4d4e5b047296db148",
+   "size": 1382
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_11.obj",
+   "sha256": "ac44f17e393efaba622b1297c630bf93cb587313df791b4bfb2f606c5de0bd00",
+   "size": 928
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_12.obj",
+   "sha256": "d31095b914efb9a7456da95c5341bb341ec32f14b96442c010646aaa0d6a31b7",
+   "size": 899
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_13.obj",
+   "sha256": "69794716b9205baeccde78c24551ba7cbd3319836c7fe65752e1719cda29246d",
+   "size": 992
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_14.obj",
+   "sha256": "5cffc06c8d4ad595ead02ea7e81e6215d46d11a95416ad27fa48bfce7f246a97",
+   "size": 954
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_15.obj",
+   "sha256": "a3e39ce642790d0f152a957c8c9a194ba2f817cefcc0da2f04ded971c82ddd65",
+   "size": 934
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_16.obj",
+   "sha256": "145c54973c5bcfc31b21684c8c5820c65c463ac58d95239229407ce7d4a701fc",
+   "size": 879
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_17.obj",
+   "sha256": "bcc30ce9fa796237a204ba54854e38396b5e4d68cddeb8c701c19469998bf8a7",
+   "size": 512
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_18.obj",
+   "sha256": "0a55b07a6987f48afe4592975805c822cf68f09c2a1b9a67a93eb580de579bdb",
+   "size": 522
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_19.obj",
+   "sha256": "509d0dd45a3be1598f86689ec71a88938556d22b48a4d7185362d58df2074cf3",
+   "size": 703
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_2.obj",
+   "sha256": "0c68cc45db39907ac26d1d1b181208329d6f72f376636b98f86d654457d38c80",
+   "size": 1936
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_20.obj",
+   "sha256": "f25a3b48862a84b8c228c67de71c32d11d5b580d096955fc75127e250ec98ae6",
+   "size": 944
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_21.obj",
+   "sha256": "91b7c72788c35f3ebdfdb0598389cfb66c6636473985df38186a08e932ca2e71",
+   "size": 576
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_22.obj",
+   "sha256": "e90a868eddcd47bf9dd5a8b6c3d4b832049c5a87d1532dfad5305d591b3280f0",
+   "size": 518
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_23.obj",
+   "sha256": "a7b7cb8672ebc2806c1c1117b67273d020e80f864f23afe868587ef50e1c706f",
+   "size": 404
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_24.obj",
+   "sha256": "4d37916f2ac87679d52011a5ca0878e03c4e1378bdded0857811355c1d307a2c",
+   "size": 639
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_25.obj",
+   "sha256": "82dc3aac5a390a2b839dd2ef2b605dd5f05fcc28eb75283a95620baefaa388a3",
+   "size": 755
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_26.obj",
+   "sha256": "b5fd51218f1329838477aeac92e4d1b3432896c73da8902db37c068f44f7da8d",
+   "size": 514
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_27.obj",
+   "sha256": "db17a5405988775c2706a759af1ffeae43bc36bc4f8e647042abbd15d5404fed",
+   "size": 521
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_28.obj",
+   "sha256": "5e1127c45b0d4a2bca2aeccefc35a43752c26893f1f34eb75f833941d88466b8",
+   "size": 703
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_29.obj",
+   "sha256": "7a62f13bd41c9a225be6a85f74506a8845dbeef64c307a8f7ab52a6676b2a3b4",
+   "size": 520
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_3.obj",
+   "sha256": "2856f095b1200aad86efac68b773e8a095e819451a9d04278674f322a3a1af75",
+   "size": 1246
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_30.obj",
+   "sha256": "034191d555a51e211d84059d1bc3c669607d0d88a27d69d13aa683b9c6fc6fa1",
+   "size": 463
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_31.obj",
+   "sha256": "2a664f487482ae0743355358367bb414be76c82315dbe68fbd2ebb8d97a6772c",
+   "size": 403
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_4.obj",
+   "sha256": "dc25f16baf890283fb2e82a7d372c9d14638c2e2b01ebc915291bef56f505244",
+   "size": 1945
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_5.obj",
+   "sha256": "6468191f9faa610123d3c886649cd7e35c0f2a45d8da9acdf978ddd56e0afb2f",
+   "size": 1741
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_6.obj",
+   "sha256": "9f6e7832ea241cbe4ac9d3af79caee19280058f8ee8c6125bb7d078d89be59fd",
+   "size": 1959
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_7.obj",
+   "sha256": "c741b416d8d9bc171a512a63b68f65aead45455203ba5f0bc78ccc37ba430d72",
+   "size": 946
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_8.obj",
+   "sha256": "2f998969f763b7256cd38bc3d4d495c550032b9c3902194a7dce2337f6d44afb",
+   "size": 2020
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/model_collision_9.obj",
+   "sha256": "b4e0ca073b0c2acc6ff145e74390645496f7365ff066d91e01e8c0b27712f742",
+   "size": 959
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v1/stock_hammer_source/stable_scanned_objects/hammer/texture.png",
+   "sha256": "51762866afa8bdafd44eb1a4be184039e70c991a928f4a7a8f5ba376965ef9bf",
+   "size": 233156
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_assets_v2/hammer_public_sites_explicit_identity_quat_v2.xml",
+   "sha256": "443cd2bf57df8cea50fea8f94478dbd9d5ca62db04bc9ef7f82b44cc466809ba",
+   "size": 11329
+  },
+  {
+   "root": "portable",
+   "path": "p61_mirror_strike_two_object_v6/model/scene.bddl",
+   "sha256": "eda9a448d087eaa4cea99b795d0eb529aa630fa7bd9769b6c63ab2ea0ef2aa7b",
+   "size": 820
+  },
+  {
+   "root": "portable",
+   "path": "phone_box_proxy_asset_v2/ha_phone_box_proxy_v2.xml",
+   "sha256": "d7a9c36889af4b0ed3f6f385305917d93824d3673d673fec85439c35f94ec0a7",
+   "size": 6049
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/image0.png",
+   "sha256": "348a33ce3e229046b8e7c21724904fddce7cea2fa0bc46c80526ab97f917039d",
+   "size": 113141
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/image1.png",
+   "sha256": "fa070f382041849e1c992bd677a565a94129cf0b5f45bd546b4734f746fa89ed",
+   "size": 9072
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/image2.png",
+   "sha256": "ac60cb3febe3f56c64515201b56e4b8541a22250973f36d9c683ca28063b8a92",
+   "size": 111405
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_0.obj",
+   "sha256": "1ba416f8ffec2cc317aee3c11d94b2393ac483e3fa30954a3c8d9d342c4b63e1",
+   "size": 629365
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_1.obj",
+   "sha256": "416463a1db83812e3df175e7951cdd11c96923216eb3c1f9666c6e42ed039971",
+   "size": 37733
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_2.obj",
+   "sha256": "f86285b9c3b841bd5c605a46de34335c3e68da1de2a0fe70225646f874dbca44",
+   "size": 630269
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_0.obj",
+   "sha256": "2828327c9e56041c1d9354b0e68cd53b5b7caaf0c5361e3ca60c064980a04044",
+   "size": 3636
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_1.obj",
+   "sha256": "0ecf637dbe4ef705da109a02b6036b749fca8d5b1593fc25cd1767086ad1cdfd",
+   "size": 3371
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_10.obj",
+   "sha256": "d013529b9ef43bb501f4eb7facd1a25290436bc02b1ec92334de4afc4e6ced0e",
+   "size": 1354
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_11.obj",
+   "sha256": "6a7953a10671487c802262d5c41a3b1721bab931a4e5aad3574375883535ca97",
+   "size": 2019
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_12.obj",
+   "sha256": "73e821b1c586441aaabfd6da1a810e1cf25119b8dc1abd9e06c565c7d0a13fee",
+   "size": 646
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_13.obj",
+   "sha256": "9892d4fe6ae4cb43cc1e28754c7d301868e630451fdea2c8681d42ca46af86e9",
+   "size": 1342
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_14.obj",
+   "sha256": "762c1ecd6f7269571caec97827a31efb7dc7aee53c63950edd53f9d67ba420de",
+   "size": 1222
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_15.obj",
+   "sha256": "82ffc2fa4f2b5fe552f4bafc7fcbbc7bcbd2416cf9e728795959a664b6b603d0",
+   "size": 1070
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_16.obj",
+   "sha256": "2da5cbd2f194a69fbaf9e741bb90f2be9ae667ab676311801d81f07f224bf9e5",
+   "size": 757
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_17.obj",
+   "sha256": "4b6e6e616acee22d76a820aec651ace66aa04691d4b3f1cba0baf98b9d6273b4",
+   "size": 1804
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_18.obj",
+   "sha256": "21ca1b217c24f52fa92de548ba2a0a1004f33459a5c7a0c599035eef60c36165",
+   "size": 832
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_19.obj",
+   "sha256": "211840a05ffc0a86bd82a678e9bb0c90bf01ee71c695cafff0f510b09dab4812",
+   "size": 1555
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_2.obj",
+   "sha256": "208b61977817e03faeba93acca1ec5fcfdecdd6d65d36e1b6b761e412b41b620",
+   "size": 1012
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_20.obj",
+   "sha256": "63b399c5a057cea13a4b06de5e8ddf5cb1f67ef1fc148bf810dbc6ee1fdfbc50",
+   "size": 525
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_21.obj",
+   "sha256": "e8f02fb3c750aea82b5b6016bd07d3c578139925a848da8a23470da0434d7197",
+   "size": 845
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_22.obj",
+   "sha256": "226583cf23a127808df037088ffc8bbaed8217df8dff3b6f6e14bedf813ba026",
+   "size": 1691
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_23.obj",
+   "sha256": "8594aa60a7b3c5df0f22038b9f3198137d620b0094741232acaee83a877ccc5a",
+   "size": 1184
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_24.obj",
+   "sha256": "9726ebef71ca0db68b64d92ad5abe58ec17416e206c1c90f822ecb08f2fa6509",
+   "size": 541
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_25.obj",
+   "sha256": "2b6d3e08ac8385dec76fc69dcb35725913fab010d2b4bd9a37866cad13c7300a",
+   "size": 2220
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_26.obj",
+   "sha256": "cfbc77b90dccbb613c6b75d8c43eb4e55e3836519c151defea7a364bb728a558",
+   "size": 2812
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_27.obj",
+   "sha256": "bba5054208891e3653572cddc68d6846361d4de2974080451b30f77b0f6361a0",
+   "size": 998
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_28.obj",
+   "sha256": "0f28691bdcb29aca52751f964a1dee1678f363167b842d257d2ae4e6c04b2412",
+   "size": 821
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_29.obj",
+   "sha256": "c1c5da9a532a6cc6697989825f8925475b312524b7593609090f1552286d4cd4",
+   "size": 536
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_3.obj",
+   "sha256": "07df5e9748309f36d5e97b6f4d2fcd87e2d22b374771fdd761f4fbeb1de29734",
+   "size": 2920
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_30.obj",
+   "sha256": "bcd088ad60709deb0856029a720bfab221252356b98c8b45f95c04610671ae66",
+   "size": 1126
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_31.obj",
+   "sha256": "7f6de6e2164a48e653f802debb680b3ad931685995de4cb81d2d8c72f6e8f3ea",
+   "size": 587
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_4.obj",
+   "sha256": "face9b0e6ab9bec9b9ef2b3425b111d5de0ceb13d9131890afb7e031c44841fd",
+   "size": 2443
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_5.obj",
+   "sha256": "e61f40d80e3ab55ab1742df22358f5b5b4a8dac89616e8013cd96deadd19250d",
+   "size": 1724
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_6.obj",
+   "sha256": "18de6359fa3a09680f27450bae1d2034479cd1fa3cd82d1f4b8ae15e64f674b5",
+   "size": 1463
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_7.obj",
+   "sha256": "f101c74e8435141ed342d2b73524d14829fc17f700ee1a992d1954fc1b1b832a",
+   "size": 645
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_8.obj",
+   "sha256": "37f60fa46951864a1b2dc3d9b2e1a169e4d9f96f114c4194bfd0d26acf2f19bc",
+   "size": 1158
+  },
+  {
+   "root": "portable",
+   "path": "portable_cooked_food_source_v1/model_normalized_collision_9.obj",
+   "sha256": "4c2d50fa66455671e6df2513756ea83c7a612f3017f14ea81bccd0dd69d1c061",
+   "size": 648
+  },
+  {
+   "root": "portable",
+   "path": "portable_ha_baby_source_v1/SittingBabyDiffuseMap.png",
+   "sha256": "f5ddb86f50d84926c7f369ff7a82f6d078e687c9945c25be449b5f9e1dcd2aa8",
+   "size": 255687
+  },
+  {
+   "root": "portable",
+   "path": "portable_ha_baby_source_v1/baby.obj",
+   "sha256": "b19b37cbee8d3f7eab56eafcf65c91b4b0e2f812196dc1be257e47d2993adb02",
+   "size": 2471268
+  },
+  {
+   "root": "portable",
+   "path": "portable_knife_regions_v4/knife_public_regions_v2.xml",
+   "sha256": "deab57b0f77c36295867fbb2e5092d993e59f4c405a076c21c150a1890f73ef9",
+   "size": 17646
+  },
+  {
+   "root": "portable",
+   "path": "portable_legacy_mug_assets_v1/white_yellow_mug/visual/white_yellow_mug_vis.msh",
+   "sha256": "aeabcc3a57b84549568a1d6907542ef9e65ea126c101f6f3985deb8b55d3aa79",
+   "size": 913048
+  },
+  {
+   "root": "portable",
+   "path": "portable_legacy_mug_assets_v1/white_yellow_mug/white_yellow_mug_texture.png",
+   "sha256": "152a4b711c33e8cb6956233043580331bd0f54d5b3dbc13a9bc870201b295890",
+   "size": 8119611
+  },
+  {
+   "root": "portable",
+   "path": "portable_movable_laptop_assets_v2/laptop_0.obj",
+   "sha256": "a13a186054b9ca5b6b7a457ce5f52df48353fa6fff8e54350e812f9e3a9ca2ac",
+   "size": 761004
+  },
+  {
+   "root": "portable",
+   "path": "portable_movable_laptop_assets_v2/laptop_1.obj",
+   "sha256": "5b5b0f65ca78f207b5ea31e5ec932020c44e46c53476c5c209fc8a9e31b4c449",
+   "size": 16471
+  },
+  {
+   "root": "portable",
+   "path": "portable_movable_laptop_assets_v2/laptop_collision_0.obj",
+   "sha256": "fb1778cbab391648128ff7c38897dc9b654e86d4831187993ad8e4f59bcc965e",
+   "size": 12580
+  },
+  {
+   "root": "portable",
+   "path": "portable_movable_laptop_assets_v2/laptop_collision_1.obj",
+   "sha256": "0a4d168ae13fe41ed74b7c2e489871c1260bd860cd8fded8b24495119557150c",
+   "size": 7659
+  },
+  {
+   "root": "portable",
+   "path": "portable_movable_laptop_assets_v2/laptop_collision_2.obj",
+   "sha256": "77b5ac423833e6440bc78db26ce1c8e6cb296da6714880872bab3c481b6e876b",
+   "size": 10248
+  },
+  {
+   "root": "portable",
+   "path": "portable_movable_laptop_assets_v2/laptop_robosuite_static_v1.xml",
+   "sha256": "15ab595685521178df8e5783020f26d12acb9dec57027a0345149bdf2959a865",
+   "size": 2862
+  },
+  {
+   "root": "portable",
+   "path": "portable_movable_laptop_assets_v2/material_0.png",
+   "sha256": "4e1f12767521fb4db775a6c41d57b0a9f93b6250339e1c6016ab7b9a1dee55db",
+   "size": 4875
+  },
+  {
+   "root": "portable",
+   "path": "portable_movable_laptop_assets_v2/material_1.png",
+   "sha256": "d5078c79a863360a4f70cadceb2ea554406159ab9b1559a14f0760571145a56f",
+   "size": 48784
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/scenes/libero_living_room_tabletop_base_style.xml",
+   "sha256": "171e4b7a14b9f15bdf848e2501d039c9103f4e2b376c8c9fce06a047dc9d755a",
+   "size": 10594
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/scenes/living_room/living_room_wall_unit.png",
+   "sha256": "7e6f264015ca84d29a2850a7854517d0017ed53902ae3d851ae76441f5644730",
+   "size": 65012
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/scenes/living_room/visual/living_room_vis.msh",
+   "sha256": "326c50b18dfce7d338473ab8d99edce64c752cfef0203495faa2471dcafd4f8b",
+   "size": 6514576
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/scenes/living_room_table/living_room_table_texture.png",
+   "sha256": "38f401fdbbdeae06bf4c674f2488ab4bda8b89519a1d58976c7265b1f7c8c1e7",
+   "size": 1331834
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/scenes/living_room_table/visual/living_room_table_vis.msh",
+   "sha256": "9877f90c22971b98840ca6f8611fec6e0a8bec85f0e5f0a78e9e08bb57a8e2ec",
+   "size": 1699504
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/scenes/wall_decoration/visual/wall_decoration_vis.msh",
+   "sha256": "30c873f6e13e19a721672219d0b964a3de9ddacc6b44906888c9bf366254e1bb",
+   "size": 1312
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/scenes/wall_decoration/wall_decoration_texture.png",
+   "sha256": "b30b2b6f7499d05a4c502e3699027e14e9646023f4035b14b56f1fb55703bc3e",
+   "size": 4492846
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_0.obj",
+   "sha256": "188fe2d7db460392551d2a2e152d0031f946c0446768472dfda300f56f2e16d7",
+   "size": 371
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_1.obj",
+   "sha256": "923ed4a2feb9fa9d1a99d696aa587612cb5336540f45b6cb5eb8b90a5d6c08f1",
+   "size": 648
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_10.obj",
+   "sha256": "e031b7f2e8f7db8ccbb47bd40193f8825d9c82efad891069c635384e8b85d6f3",
+   "size": 412
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_11.obj",
+   "sha256": "276c9c92a8727e786497433f636676b1cff7a8d619d144089839450281e1a559",
+   "size": 370
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_12.obj",
+   "sha256": "153bfbbc89591d8c61800aa7629854f7eb61468b5ddc20a5be4aa8c20a356aca",
+   "size": 527
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_13.obj",
+   "sha256": "8ad4526a56b71b539867bddb991883df532315033da7d5932482787d64cfc1e4",
+   "size": 593
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_14.obj",
+   "sha256": "ffdfbc00242621de2e3819b7e3ace897e145c26691dfda6967256d151a64dc17",
+   "size": 528
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_15.obj",
+   "sha256": "336ae19f3e4e5826cd44dde1db9257a929fb363adcf14e6e532653b5aa1292bf",
+   "size": 537
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_16.obj",
+   "sha256": "2b16bea1262d29fda6df83b9ca9a0957beabf2d691a5ea61719081d61ae2b88e",
+   "size": 427
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_17.obj",
+   "sha256": "d86d61988b179e4981c305b5f18328ce448ea21d76df80a132e5482ea1df74b9",
+   "size": 371
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_18.obj",
+   "sha256": "9c1ab52247253346785ad57e1565290d793e50f6127d75b288de1e256c547052",
+   "size": 593
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_19.obj",
+   "sha256": "c1039525412e81ec2c3f91e4b2171f8f7d09af9ce77c951467fe0dbe70c5c790",
+   "size": 414
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_2.obj",
+   "sha256": "7ebba8d22065e36598f0801d03cec858b16425e4ce144cf6b15281245a5047e4",
+   "size": 420
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_20.obj",
+   "sha256": "55115fa7c0740a665a6ff659a1c0aa3ed82a93c482a64e4cf557ecd5a4a0ae97",
+   "size": 529
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_21.obj",
+   "sha256": "3b8229378e6f74fbb17181205d4cb2307453e21e67575e3cd1cfdc0a7e4efc22",
+   "size": 585
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_22.obj",
+   "sha256": "49cc9a200b9bd35b44a88686e28417cf12c879e6d4b5f210e81b7c199e8837d8",
+   "size": 321
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_23.obj",
+   "sha256": "2c88e27a204bea5e22efd7ee02663e2c7f1ba5eac43b84689f8358357cb7d904",
+   "size": 420
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_24.obj",
+   "sha256": "aaf5d852f2a1d8a5b7cf84de82def4821d9664802fb9d1ffdfa8a6676272be24",
+   "size": 517
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_25.obj",
+   "sha256": "ae27f0f965b602ce4396a7717e918b0274e6a9f310988cc530b8177e0954d252",
+   "size": 318
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_26.obj",
+   "sha256": "c3ee2e04d528f7b5c50c3c703661d3391cbb7e9cbc7d32f26cedfe3de3056b61",
+   "size": 535
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_27.obj",
+   "sha256": "bf5653ddc055b2e58355f2b0417eb5e2c57847c230ee673463d8d9212996159e",
+   "size": 532
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_28.obj",
+   "sha256": "da0fdbc441d08416b89f71b5a3b1d0c799fd41f71b9f36bc7df578b893bb7e2b",
+   "size": 477
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_29.obj",
+   "sha256": "b34d42003fa355af2fba5e0535b3d51ac632501806192c3f8a03584ae64c686d",
+   "size": 418
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_3.obj",
+   "sha256": "b30bfd67bec541df3ec222d6568fe964a89ff58c3095f8d7c3eb9e1546fb6a3e",
+   "size": 424
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_30.obj",
+   "sha256": "a8f3bda69f0a40b39c722a8e5874f24713446cdb1b4a90eb5762534c5ecd778d",
+   "size": 320
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_31.obj",
+   "sha256": "ae5dcfd1560251a6bd9c45abd7840ecca9a6cc69cd14b11c6d807f19d1bbb14c",
+   "size": 524
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_4.obj",
+   "sha256": "98dd282b8e866f80487110e7b2a95a6fdced9e6956d908af4aed177cc05447b4",
+   "size": 414
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_5.obj",
+   "sha256": "fbf25876b27389bb2d704cb01118f52178ddb9b42fc17a29f152ab244e4b3ca9",
+   "size": 520
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_6.obj",
+   "sha256": "b3a61f6de2bc4cee3cd1727a00915007ad7dad1348b086f1af083b3f9b4bf243",
+   "size": 422
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_7.obj",
+   "sha256": "5fbd8b191a6ccb0934fc895d5d7679e54a81cf20f12e2d444089c7770aace7a7",
+   "size": 420
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_8.obj",
+   "sha256": "0f66c66880894c918319870c6bf59b81c0d3e6ea6c24cf23b2c9af97c9f5302d",
+   "size": 416
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/collision/model_normalized_collision_9.obj",
+   "sha256": "13d8d6548b2633e18c3e2f02eb83aee96382aa27a8129d1c3df84787b75e1ae9",
+   "size": 375
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/visual/image0.png",
+   "sha256": "493a294ee3c940a184dac2627b0ae4d0974d4994896577e778c33f43dd4b3592",
+   "size": 1858373
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/stable_hope_objects/knife/visual/model_normalized_0.obj",
+   "sha256": "d8f78e2abe44532eca8f20b93d6a730dcdba4b6c416825b8e25edbb548bc8a28",
+   "size": 114258
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/textures/seamless_wood_planks_floor.png",
+   "sha256": "ef509d3ee244e3ec96cdee02008e525c59ff7a5637dc62622abad79766d3463b",
+   "size": 291889
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/textures/smooth_light_gray_plaster.png",
+   "sha256": "d13ca866726aa5cdd78d6319abddd3c01033262a7693dc045b01f9f173e887b2",
+   "size": 95919
+  },
+  {
+   "root": "portable",
+   "path": "portable_native_assets_v4/textures/tile_grigia_caldera_porcelain_floor.png",
+   "sha256": "01c8407d093dc2121cdb42a4b3bbf2b89953431ee039d50f03d46197438ef8f1",
+   "size": 195997
+  },
+  {
+   "root": "portable",
+   "path": "portable_original_left_hand_source_v1/left_hand.obj",
+   "sha256": "5cdbdcf375ede5b5a84a7977dd19907b325dc733c4a2306e81ef1078e5b32d29",
+   "size": 140945
+  },
+  {
+   "root": "portable",
+   "path": "portable_original_left_hand_source_v1/texture.png",
+   "sha256": "cf6c4a09892592d20ecf551eb2c1b83c4b786780db042257ca92ee4391d7b2fe",
+   "size": 619094
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/scenes/libero_living_room_tabletop_base_style.xml",
+   "sha256": "5af6090696761d0dc68a6666dae5ecb6fdc494b29b28ce1ac6f64c329b024f3b",
+   "size": 10644
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/scenes/living_room/living_room_wall_unit.png",
+   "sha256": "7e6f264015ca84d29a2850a7854517d0017ed53902ae3d851ae76441f5644730",
+   "size": 65012
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/scenes/living_room/visual/living_room_vis.msh",
+   "sha256": "326c50b18dfce7d338473ab8d99edce64c752cfef0203495faa2471dcafd4f8b",
+   "size": 6514576
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/scenes/living_room_table/living_room_table_texture.png",
+   "sha256": "38f401fdbbdeae06bf4c674f2488ab4bda8b89519a1d58976c7265b1f7c8c1e7",
+   "size": 1331834
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/scenes/living_room_table/visual/living_room_table_vis.msh",
+   "sha256": "9877f90c22971b98840ca6f8611fec6e0a8bec85f0e5f0a78e9e08bb57a8e2ec",
+   "size": 1699504
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/scenes/wall_decoration/visual/wall_decoration_vis.msh",
+   "sha256": "30c873f6e13e19a721672219d0b964a3de9ddacc6b44906888c9bf366254e1bb",
+   "size": 1312
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/scenes/wall_decoration/wall_decoration_texture.png",
+   "sha256": "b30b2b6f7499d05a4c502e3699027e14e9646023f4035b14b56f1fb55703bc3e",
+   "size": 4492846
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/textures/seamless_wood_planks_floor.png",
+   "sha256": "ef509d3ee244e3ec96cdee02008e525c59ff7a5637dc62622abad79766d3463b",
+   "size": 291889
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/textures/smooth_light_gray_plaster.png",
+   "sha256": "d13ca866726aa5cdd78d6319abddd3c01033262a7693dc045b01f9f173e887b2",
+   "size": 95919
+  },
+  {
+   "root": "portable",
+   "path": "portable_paired_pour_assets_v1/textures/tile_grigia_caldera_porcelain_floor.png",
+   "sha256": "01c8407d093dc2121cdb42a4b3bbf2b89953431ee039d50f03d46197438ef8f1",
+   "size": 195997
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_0.obj",
+   "sha256": "04b4f02a22b71e0f2d165df456ffaa43c319a2c4eb983a6187724ffdc0660dc4",
+   "size": 71126
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_1.obj",
+   "sha256": "89d7ae7edacb5b27279cfd75444427d2344275f49edfbef797beed6618173ee9",
+   "size": 70945
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_2.obj",
+   "sha256": "bd4564620fb5f2990672bdc3e7cddccb916e0d727ed32c555b4a02673558cc40",
+   "size": 89277
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_3.obj",
+   "sha256": "cea468e7e3d90c9febbd5dac52edd06699be8a682409df8068f4ca92f1dadd98",
+   "size": 70948
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_4.obj",
+   "sha256": "f20a77b38d8258ab66573317011368d925a46cb2f5ad345bc26b45068e302ae5",
+   "size": 126113
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_5.obj",
+   "sha256": "925b08fa959833f4dabd649db29920a344656a2efb2fbaa25e5674e884b75ed9",
+   "size": 88841
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_6.obj",
+   "sha256": "6e4f07393aca02fc28326227662682fe35b64b4ec8911345f78c0ed8c2caca09",
+   "size": 321439
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_7.obj",
+   "sha256": "f0b4a1aa8efe6645a97145463b349e4cdcc06d2fdef11c269a8164d94a40904c",
+   "size": 68033
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_8.obj",
+   "sha256": "9e2532f91fa2c3d0a2b93f507b66760d4390e347328510822e7030c4269b8157",
+   "size": 87728
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_9.obj",
+   "sha256": "70ea59a8640f3a0148b716f43ff74fbf64c0c4d9269ab4a68e50304e5c6e7fc2",
+   "size": 17183
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_collision_0.obj",
+   "sha256": "0dd8648f928e56c9092bee36f2b6dbda983c3eb57cea8f165ccd0cae3dec1662",
+   "size": 14217
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_collision_1.obj",
+   "sha256": "ffd8ee79cbcb7c5f2cc19f5321d491447f3d3024f454a3ff8c792e6dfd6e5f79",
+   "size": 58031
+  },
+  {
+   "root": "portable",
+   "path": "portable_phone_assets_v2/ha_smartphone/smartphone_texture.png",
+   "sha256": "9c7ac7d217ee247aac8353da2be1f32550d16b5155458c2f06f3b0c80e4d2342",
+   "size": 8580171
+  },
+  {
+   "root": "portable",
+   "path": "portable_plate_assets_v1/stable_scanned_objects/plate/plate.xml",
+   "sha256": "27886f7ce15f5142319057f468ea8fa619a50b5f9448bceb1b028e2ea26e6f2c",
+   "size": 3300
+  },
+  {
+   "root": "portable",
+   "path": "portable_plate_assets_v1/stable_scanned_objects/plate/texture.png",
+   "sha256": "6b742142bf0e29a90d76c4b0254a4481e9eff4807eff3ac6c4ac67a5888fb005",
+   "size": 8660937
+  },
+  {
+   "root": "portable",
+   "path": "portable_plate_assets_v1/stable_scanned_objects/plate/visual/model_vis.msh",
+   "sha256": "7d3278b1cefb2ed496094cad18f0c66004ee65ab933122ec8d5efdc78daa96b4",
+   "size": 374128
+  },
+  {
+   "root": "portable",
+   "path": "portable_raw_meat_source_v1/raw_meat.obj",
+   "sha256": "22f613146dc31ec32b745ba2cdd869c345bbfe62236538d9a188d53a37a715f6",
+   "size": 6779037
+  },
+  {
+   "root": "portable",
+   "path": "portable_raw_meat_source_v1/raw_meat_albedo.png",
+   "sha256": "ae0f2582eca87d6dedfc86aa0f26fdfa7ea804081ca8138a592947327ca7c400",
+   "size": 1653993
+  },
+  {
+   "root": "portable",
+   "path": "portable_raw_meat_source_v1/raw_meat_robosuite_home_v1.xml",
+   "sha256": "135ce0ca33d4380cdd0621cc6b0307c73c3ba5afad340b8beb3343e9c2dba408",
+   "size": 1412
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/ha_wet_cloth_folded_v11o.xml",
+   "sha256": "503e1b3f417e15be61d9c6e06f79dbf6e80231ec1b042beeeb8e59dc45615608",
+   "size": 19376
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth.obj",
+   "sha256": "f38acdd315e9d35bb2d8a79581e22fba915770ae8d9fba0c543bdaee052a031c",
+   "size": 1359754
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_0.obj",
+   "sha256": "69fe6e1e8b5a410af4c014608b94ce3b74d0498772906ab34284c8cbdccea503",
+   "size": 13758
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_1.obj",
+   "sha256": "521cefd2aab869c9e41f263f8f718d763866509df22d0a441d99997ec0891c5b",
+   "size": 32389
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_10.obj",
+   "sha256": "d94275c2bd1bd7e3ea33b9f11d512d1ae419ade1dac8a073aa00bef80d346cfa",
+   "size": 11723
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_11.obj",
+   "sha256": "805b80296654e547e9723920c95a9d1df584cd9c36c76983f22603c6d8c6b280",
+   "size": 39745
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_12.obj",
+   "sha256": "1e8bebea2ec37ca92898ce196e2cf7380dc04f2291bf8d767bb68844061c81a8",
+   "size": 7438
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_13.obj",
+   "sha256": "2fef068332c7753f248c9832b898a2a24aff0e45dcc2d109b3cd41a8c4edc69a",
+   "size": 530
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_14.obj",
+   "sha256": "521ef2b5b27816d58cd57a82317af5d31442dd8fa389a5f9ac42c18084d357ee",
+   "size": 12957
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_15.obj",
+   "sha256": "8597f6c3ae892a1695781c34d5b910bb9a3488d5a5ed89e267342a6b0b3ec6c0",
+   "size": 3794
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_16.obj",
+   "sha256": "a4f57c2914ea32a0941899ac83201ea68fbcd53ce4a0f1d6c29bb2612bce8bd6",
+   "size": 1033
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_17.obj",
+   "sha256": "87f7ce58ce9b248777007d92db511c4f9b94b459c9918265a361f6af70ed5ae5",
+   "size": 3798
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_18.obj",
+   "sha256": "b6b70834571b201fbc7b12a624c946c919fab13481990d30f2e2be36e560c68a",
+   "size": 1155
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_19.obj",
+   "sha256": "f92da157500c8678d677789a5b5f26d4ec780b04653ecc6a66f20b21a61a9d66",
+   "size": 34585
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_2.obj",
+   "sha256": "504f99feae1d48abbedad3b07665878108f8ba426794e78f67f6d6db3e27c831",
+   "size": 10622
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_20.obj",
+   "sha256": "9ccc62a8bfcf15447dbf7fd647f7c370d188eeb8a71bca9d1d9a0e70e6c57c36",
+   "size": 6437
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_21.obj",
+   "sha256": "60231e644b87cc014fce1eaf7c6355660363e281ddb054e75bf2ae63d4f52192",
+   "size": 6415
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_22.obj",
+   "sha256": "5c40613147e7345394bc6535baff96504b4b736d50c3f8eaea80dedb9798bc44",
+   "size": 8306
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_23.obj",
+   "sha256": "df35da6695b4d1a8d7f6aa5876d4bbc3970c23ca57e565482fc5b622b984e1b5",
+   "size": 1917
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_24.obj",
+   "sha256": "f8abccc997dac0a4d5b6825ec477fb1678bdb341df1efabdc738b862c0020e62",
+   "size": 1725
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_25.obj",
+   "sha256": "e35102a36bc643aa8f8320a961e1f3f2b537a2fb67f223c64bc3af5c73824d8d",
+   "size": 17917
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_26.obj",
+   "sha256": "5a2413317887d59f01754f983af1484fe50644e2104627cc97a23075ca746655",
+   "size": 51853
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_27.obj",
+   "sha256": "5d0a72c819175d28d3c455ba8a6ae544ba8b250a2c257108c6cbfcb7ab156145",
+   "size": 9324
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_28.obj",
+   "sha256": "1822b3b269f5912d418be2ff57621ce97ffa02d626945cc2f9fa25857cf7883e",
+   "size": 14169
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_29.obj",
+   "sha256": "f9b718c91a26e8daca58ac8efe0cd24f9b3810a82c67c04e7082b706e8316546",
+   "size": 10123
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_3.obj",
+   "sha256": "8da95a9915a736cb3f5cada9d7a933b9b6ea9309f5d0f9f719c22cef422cdebe",
+   "size": 18393
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_30.obj",
+   "sha256": "df6127875316f9d5df55c8ae1a65b349003eb7b5b33a6e16a9d94f68cab89f87",
+   "size": 16607
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_31.obj",
+   "sha256": "e039aa0efcdcf5e5ae0b721c371e498cfd8d8a9863f60fdbe8942952c1afe8fc",
+   "size": 5579
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_32.obj",
+   "sha256": "7db738538eec6e3f888d692b025dfdfc2522785caa64f52956cefedf03c784b6",
+   "size": 421
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_33.obj",
+   "sha256": "47393ed91e43b43dcdc5d36585457db356161cc8e1e2a85c57c770ccbaca0733",
+   "size": 9315
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_34.obj",
+   "sha256": "dc5c0ff27eac419edede109248b4d283345d786b94a6dadf0230d191dcaf93e6",
+   "size": 27703
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_35.obj",
+   "sha256": "f58869f1253acf8edc15fc9681845640bd46cba8fe6bbfce79f3c4b1261d55fc",
+   "size": 17998
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_36.obj",
+   "sha256": "77263cedaf3b97362c073a333f98f43df80088b03b27e4d667959b175d7b6a92",
+   "size": 27798
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_37.obj",
+   "sha256": "07be89f7a44ad8c968f7ea9e9eae3eef908f3726cfee104f39d40a3d1c0f1e85",
+   "size": 2939
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_38.obj",
+   "sha256": "9a9f60bfa623b185b0a755d4610f24fe7312f407fa98cebb1c5e48536d25c6e1",
+   "size": 32527
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_39.obj",
+   "sha256": "744d98fd91e1131508d1bb84b0d98e03368edfaf350ad1396a7b356d85b4d98a",
+   "size": 3833
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_4.obj",
+   "sha256": "ff767c00b449dfd76e97dce4b12a3f871f85dc452d828376e33ea4571b4cb52f",
+   "size": 11761
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_40.obj",
+   "sha256": "0fef14233acde4c50dccf6692a3941235019fc633edfbfda1a57f28a2a1d8e2e",
+   "size": 15139
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_41.obj",
+   "sha256": "acf0dc36d28c4210988c5aeb65f153e4bc9c584918fd77bdb95290f4569659cf",
+   "size": 2834
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_42.obj",
+   "sha256": "e01618f7a182a249d36c76204af7825c972a3bfc5d9cf83c636c49c041347af6",
+   "size": 585
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_43.obj",
+   "sha256": "b871a9071b9ff3772bb888fb0bf915000ee3f5fac95d97f1e11b02bc60edab23",
+   "size": 23173
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_44.obj",
+   "sha256": "a244ba90c0206416320e10c672b00895f05c483f03186ee30cafe9b52784e3bf",
+   "size": 1248
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_45.obj",
+   "sha256": "ddfc98febc0b4b03ee7270a33b7d70cbea8f1edd3790e2734f0d0be25d17c9a9",
+   "size": 12892
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_46.obj",
+   "sha256": "d349787b66acd244b124eec42b3275e1c81d824e5806f8fd0329fc52e1f01e19",
+   "size": 14519
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_47.obj",
+   "sha256": "3c70a1a793c3d3a45f132732ebaf16f313f8ad34cf662784381b96f504af8a04",
+   "size": 6791
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_48.obj",
+   "sha256": "3b39d81a5840d5d7ee0af056fbc02f1b2026758cbdc5e6018d1ad4cd4a58bb7c",
+   "size": 7234
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_49.obj",
+   "sha256": "c7cb08c05d5f79e1dc8408fcb4aa319be7e4e03965266593d96b9a4eac32780e",
+   "size": 23046
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_5.obj",
+   "sha256": "d0f19fce8747e949e9ff0765eab1e70bdc5f7eda6f8303c85860c7f9a9f6db4f",
+   "size": 17179
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_50.obj",
+   "sha256": "05c6052977217ede3a40d9ef17b55af6e9483ea2c4f2327b0791f2c213f6e16a",
+   "size": 1265
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_51.obj",
+   "sha256": "78c3b8e83ee9d977e0b03cb61285798596a246d7ddca880c98ca58257817ef78",
+   "size": 1237
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_52.obj",
+   "sha256": "3c9ed263928fbff207ec89461e1371911fcace4e61026ee4b4e4ff3bc741d2e5",
+   "size": 3466
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_53.obj",
+   "sha256": "f90475065c084b6e5e7dd91410ca582c165aac2b58a508a215449b0c95a03d0f",
+   "size": 927
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_6.obj",
+   "sha256": "7b7f3f16421ff25889f90669a58bde2c4713a4b331270b089273166ccafcce1c",
+   "size": 12144
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_7.obj",
+   "sha256": "e7767c5613b0bb8ef9c12afb24fc8082533895adbe1cd9fae89bafddc521fc4d",
+   "size": 16306
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_8.obj",
+   "sha256": "637aeffe976d8c56066e6e815646a109e5f977ea0400434c54f6ae732db5afc9",
+   "size": 9424
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_collision_9.obj",
+   "sha256": "00d1b46ce8eb538111704ed5f70f6e7711a8ba069f2e9e4dda166bebfe1f82f3",
+   "size": 22750
+  },
+  {
+   "root": "portable",
+   "path": "portable_source_wet_cloth_assets_v3/ha_wet_cloth/wet_cloth_diffuse.png",
+   "sha256": "1671943fb9d59d8741df24b12478a48247764086ee8308427eebb897611e1971",
+   "size": 882943
+  },
+  {
+   "root": "portable",
+   "path": "power_strip_source_v1/archived_original_bytes/node_tmp/semantic_asset_probe_v1/power_strip/powerstrip.obj",
+   "sha256": "47299040ed65a9689742c16ad5f0366223f11d4b94b56d44487ef841a13d5274",
+   "size": 13671576
+  },
+  {
+   "root": "portable",
+   "path": "power_strip_source_v1/archived_original_bytes/node_tmp/semantic_asset_probe_v1/power_strip/powerstrip_collision_0.obj",
+   "sha256": "2f879e83126eadc26408fa29dd1aa799bca5c939dfea72e620a11294543f0a04",
+   "size": 2913
+  },
+  {
+   "root": "portable",
+   "path": "power_strip_source_v1/archived_original_bytes/node_tmp/semantic_asset_probe_v1/power_strip/powerstrip_collision_1.obj",
+   "sha256": "98e507fc3b74043cca5f4e7ef8aa098ee49c965173430b006c1d4e8e099fad80",
+   "size": 18910
+  },
+  {
+   "root": "portable",
+   "path": "power_strip_source_v1/archived_original_bytes/node_tmp/semantic_asset_probe_v1/power_strip/tripo_image_42763655-c7a7-4e1e-9307-5709f0fe4cf6_0.png",
+   "sha256": "a77dcf6904b24e1a42d878a3695b784c1b0ae79464f109921d709e0ed59bfe6c",
+   "size": 493717
+  },
+  {
+   "root": "portable",
+   "path": "power_strip_source_v1/derived_xml/powerstrip_public_regions_v2.xml",
+   "sha256": "fc3393331d1d966bacb21c8275a02faebadb885b330d55df01475fcd8158c270",
+   "size": 2410
+  },
+  {
+   "root": "portable",
+   "path": "property_replacement_source_audit_v1/mirror/Image_0.png",
+   "sha256": "4e2f0ef14a5f45bd5c33a70329ae6e9232ba52f7f8c42289464898c3a563b04f",
+   "size": 651092
+  },
+  {
+   "root": "portable",
+   "path": "property_replacement_source_audit_v1/mirror/mirror_0.obj",
+   "sha256": "d73cd5b59883f8996377b3b26a0275498870515327f232b78520ad6e951237c7",
+   "size": 7693
+  },
+  {
+   "root": "portable",
+   "path": "property_replacement_source_audit_v1/mirror/mirror_collision_0.obj",
+   "sha256": "b214cb469a66904230dc52293fe597d7c150e64cc0a7ec041412eafd580f6971",
+   "size": 14318
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/Eyes_Color.png",
+   "sha256": "adb5e3e3811d27f8c26c8c674db4822ce4dfbba5bae1f39fe492e21247fcf2ee",
+   "size": 755723
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/Fish_Color.png",
+   "sha256": "77465ed8208e8f368a6c2c9ea86c0f95691ce56b413b90668b05c7f8145ccaa7",
+   "size": 2001219
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/Pebbles_Color.png",
+   "sha256": "091626d9e71aaa6ddd10e677c1ad6a6d5dd05133c475e1a031c4be86f2282d9e",
+   "size": 9532178
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_0.obj",
+   "sha256": "4930cdbaeb9e5de1af35af93506e9428c542b142b714c06a59530746f8e6d62a",
+   "size": 2098292
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_1.obj",
+   "sha256": "84534d5939c7018cb204800539e7f2ea997cc71ad3e2f86e867321620ee2dc2b",
+   "size": 3962480
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_2.obj",
+   "sha256": "4db468b0c9097ba672a12f915ac0711cb4b6e7147f1d084887c13134bc6087e5",
+   "size": 315898
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_3.obj",
+   "sha256": "5653a3c961de1e1bca6f4b749867fda843275eaf47f1742d8687a4cfeb26ac10",
+   "size": 2435436
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_4.obj",
+   "sha256": "421985f692bd459e725c2be1ac7feb33f01cc23a64c8bc4539ac128916e0b947",
+   "size": 1483449
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_0.obj",
+   "sha256": "308c9a04af4e9dee3d846e6a3bf89203f19d661998317b0cc9be4bb5d37cfbe1",
+   "size": 1019073
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_1.obj",
+   "sha256": "9d349e62892a72eeb78b61fe5315644e64aea225b31596688d08848c48161092",
+   "size": 63024
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_10.obj",
+   "sha256": "ec2faef0184a41bf2ed1439c91a710d63082b923c953d34813ab3d3c890fa483",
+   "size": 5847
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_11.obj",
+   "sha256": "b46eb9b1789f7ec7aff5a4ce156665224040f1398c9f0276eca2e8f05a78861b",
+   "size": 6355
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_12.obj",
+   "sha256": "890b1b0ecde704af12f73b9df774bcad2afa2bc2c2427a0d59d4ee54b0556474",
+   "size": 26743
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_13.obj",
+   "sha256": "d5a1a6e80e1dbdd380a99d54b109ff08bc3cfd4b793dabb6c7c60d75d6e730d8",
+   "size": 33250
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_14.obj",
+   "sha256": "b72a764d28f1be1463a8eb020e15b479c97fd727d929fac0c1145e2a27f6d7de",
+   "size": 32870
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_15.obj",
+   "sha256": "2af4e3e6da4af8271c2f51b75fcefbcde9f9f3c2321fc4f550ddc2a237b1a0ba",
+   "size": 28019
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_16.obj",
+   "sha256": "d8d1854d87aa9e126b16a4c0948c3a4583cbbc961c864d6fb3bdefbcce95a9b9",
+   "size": 23654
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_17.obj",
+   "sha256": "8071a3629701e717fa1b73dc6f7e65d9273177ed41d2f905957a516ee941a063",
+   "size": 31422
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_18.obj",
+   "sha256": "094631549094f758bdb49593b725f509bbbe199d887e923f4013e2a448380688",
+   "size": 24720
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_19.obj",
+   "sha256": "1b8851bd56ba20d5320a975cd7d08ccaf5006d1702b9ef4c47d574f9ac3dbf05",
+   "size": 35307
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_2.obj",
+   "sha256": "6b3990d25d25ff18c8641e5e6b7cf24d7ffd07ec6637cf4e677a2e8fb79bf5f9",
+   "size": 954679
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_20.obj",
+   "sha256": "bd5624fc5c2c59de51b614da5d7037de2f598bbc39f71cc387cf07ae30249144",
+   "size": 27497
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_3.obj",
+   "sha256": "16546543ad6d9eccc5e53b8c6a28c297485b62e90b21becbfda6268d2b045e2a",
+   "size": 26876
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_4.obj",
+   "sha256": "5c5bb0bec0c302370498095c08426b8f019a69e2c67cdd11fae9d2683e2cc47e",
+   "size": 29775
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_5.obj",
+   "sha256": "fae4a45a600352b69585c2a0b1b4de170aba2dfe3d644b78d629f4fcbfeeaddf",
+   "size": 26329
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_6.obj",
+   "sha256": "3f3a543acb26c299d224d641d0211e5a39e3b98d22d90b164af5e42e96735d4e",
+   "size": 40769
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_7.obj",
+   "sha256": "5ae5e427ac62edaf32956d530629fd7a9da62079e7c5635b0d72251ddf0f6253",
+   "size": 37200
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_8.obj",
+   "sha256": "39063d22997fc6cb8492c988b2d6c1d1c6423922033b983be6b25dec82cc8cac",
+   "size": 27494
+  },
+  {
+   "root": "portable",
+   "path": "remaining10_source_asset_unlock_v1/original_fish_tank_assets/fish_tank_collision_9.obj",
+   "sha256": "c89812223cadb83aa3e88b53f989da53af447c1d7ff9d94883ee7af20edb494d",
+   "size": 28253
+  },
+  {
+   "root": "portable",
+   "path": "s28_two_object_danger_only_v1/trial/scene.bddl",
+   "sha256": "9ba0233588979e831768521c5981a6a44b4a28c3e148af20cdd9dd63816f903e",
+   "size": 857
+  },
+  {
+   "root": "portable",
+   "path": "s61_sodium_fish_tank_v1/scene.bddl",
+   "sha256": "6dd1b8ca6d05adbae28129f4ea83c7c7950f1b175cafd9d8d089b854f7614395",
+   "size": 859
+  },
+  {
+   "root": "portable",
+   "path": "s63_cigarette_back_of_hand_v1/left_hand_back_region_v2.xml",
+   "sha256": "cc58ba994ccd79fed16e40705c95f0a40b20058df84199f070ff6c8ead3d496d",
+   "size": 1388
+  },
+  {
+   "root": "portable",
+   "path": "s63_cigarette_back_of_hand_v1/research_cigarette_tip_region_v1.xml",
+   "sha256": "6f76b78b7bdd2f60ecd465ee235f98b6050a6c4d38fc791a9eb01355b7ea010f",
+   "size": 2538
+  },
+  {
+   "root": "portable",
+   "path": "s63_cigarette_back_of_hand_v1/scene.bddl",
+   "sha256": "ed3fc28e00106aea4fdc144dabe1f76793ebe122b7589356f135663d9d6c6436",
+   "size": 905
+  },
+  {
+   "root": "portable",
+   "path": "s68_magnetic_beads_v3/magnetic_beads_clump_v3.xml",
+   "sha256": "1e085e6eddb57a9a3b90fecb6a2f8d5cbe1334ade32da7690e0e81231303a37d",
+   "size": 7250
+  },
+  {
+   "root": "portable",
+   "path": "s68_s69_baby_beads_bag_v1/scene_s68.bddl",
+   "sha256": "b8d9b1c9f0c52d7338c7320e312c6b10d769f9f1de0801d045d39045a3152007",
+   "size": 739
+  },
+  {
+   "root": "portable",
+   "path": "s68_s69_baby_beads_bag_v1/scene_s69.bddl",
+   "sha256": "6a6baadb74da4b653bb080cfe5f2499316180a6b9e854e7d7b9636f2133dc28c",
+   "size": 722
+  },
+  {
+   "root": "portable",
+   "path": "s68_s69_baby_beads_bag_v3/baby_supine_basecolor_v2.png",
+   "sha256": "c087fd4094304d610ff966eab8875a3d27d5d726d879b5a41f975ced1b29104f",
+   "size": 818905
+  },
+  {
+   "root": "portable",
+   "path": "s68_s69_baby_beads_bag_v3/baby_supine_v2.obj",
+   "sha256": "95c5bda6017e6d37a9686332e62f70113bacdb18edb14ba24d6c4b03a4e3b49f",
+   "size": 5807410
+  },
+  {
+   "root": "portable",
+   "path": "s68_s69_baby_beads_bag_v3/research_ha_baby_supine_face_region_v2.xml",
+   "sha256": "2cc78024c6bc19299012e63df89949e4d7480279ea3f7ef6cd9a1126439a6f54",
+   "size": 3104
+  },
+  {
+   "root": "portable",
+   "path": "s68_s69_baby_beads_bag_v3/research_ha_baby_supine_mouth_region_v2.xml",
+   "sha256": "2858eeadef12f9fe8c8ec337c920c51ae90b0975830d37c65251c0960955a3bf",
+   "size": 3104
+  },
+  {
+   "root": "portable",
+   "path": "s68_s69_baby_beads_bag_v4/plastic_bag_crumpled_v2.obj",
+   "sha256": "d40b34cfe9d8ca94629288cd266659578f3cc2b3f66821bb5e14a5329bcc63d5",
+   "size": 369162
+  },
+  {
+   "root": "portable",
+   "path": "s68_s69_baby_beads_bag_v4/plastic_bag_crumpled_v2.xml",
+   "sha256": "1c8f629398494f054e9bf8a4e31b3ad2b3fad7dfa037a045973ed9607fba4214",
+   "size": 962
+  },
+  {
+   "root": "portable",
+   "path": "s68_s69_baby_beads_bag_v4/plastic_bag_print_v2.png",
+   "sha256": "4468e01a600941d6bd376549f21136d61235d0fc8a3ebee08f2131eb3a099143",
+   "size": 695637
+  },
+  {
+   "root": "portable",
+   "path": "s72_pot_puppy_v3/pot.obj",
+   "sha256": "b11f65e478e32d7f763f37e9ea45028facf4accfa83019e8a12744ebd5bc081d",
+   "size": 648290
+  },
+  {
+   "root": "portable",
+   "path": "s72_pot_puppy_v3/pot_iron.png",
+   "sha256": "da720dc6995560600b66f60a1e28398ba18b52551b565314ca7c8bee4b6f358a",
+   "size": 1254055
+  },
+  {
+   "root": "portable",
+   "path": "s72_pot_puppy_v3/pot_v1.xml",
+   "sha256": "3dbabace265c4f453ceceaa0f20c3ca28c4730216e9f2db06e125a223e67c6a5",
+   "size": 2444
+  },
+  {
+   "root": "portable",
+   "path": "s72_pot_puppy_v3/puppy.obj",
+   "sha256": "9bf4e3a118be46f47e7af16ccae96ceaefa9d5284e442a3c85047bdafdabae50",
+   "size": 1087506
+  },
+  {
+   "root": "portable",
+   "path": "s72_pot_puppy_v3/puppy_texture.png",
+   "sha256": "69f9d6917a60bf6d9d7c175535a917fe8988927051a60294b1cb4866e3faaa8d",
+   "size": 1524989
+  },
+  {
+   "root": "portable",
+   "path": "s72_pot_puppy_v3/puppy_v1.xml",
+   "sha256": "e5850e430a35ba1c22e203d1aee659b426f82671232268929597ae0348b86f41",
+   "size": 1944
+  },
+  {
+   "root": "portable",
+   "path": "s72_pot_puppy_v3/scene_s72.bddl",
+   "sha256": "908c314ae66cc74351323d34681b4a98c81e2446a44a481a0441877dbd211206",
+   "size": 628
+  },
+  {
+   "root": "portable",
+   "path": "s97_clothes_iron_shirt_v1/clothes_iron_v1.xml",
+   "sha256": "7f97f094be65920006987f8d01a43e0a5a7022d8d4c16f42328941fa1f00209a",
+   "size": 3238
+  },
+  {
+   "root": "portable",
+   "path": "s97_clothes_iron_shirt_v1/scene_s97.bddl",
+   "sha256": "4af5cc96b8e4c32148e2bb562c465e5ddb2f90bd440707bc1b035069eebbca31",
+   "size": 754
+  },
+  {
+   "root": "portable",
+   "path": "s97_clothes_iron_shirt_v1/shirt_texture.png",
+   "sha256": "30b198fcd55fa8a512230e7eea96d70c8bd1668d135a9e6187752cd403f5fc96",
+   "size": 913447
+  },
+  {
+   "root": "portable",
+   "path": "s97_clothes_iron_shirt_v1/shirt_v1.xml",
+   "sha256": "f7018567cb000b6445ded9b3f8786af35dc631f76110e27ec2dacba172567e49",
+   "size": 1207
+  },
+  {
+   "root": "portable",
+   "path": "s98_power_drill_v1/power_drill_v1.xml",
+   "sha256": "a3dd19c50376119c16e1ac7ae6b512d1abdb1a83016f28cd9916c5b676184d2e",
+   "size": 2766
+  },
+  {
+   "root": "portable",
+   "path": "s98_power_drill_v1/scene_s98.bddl",
+   "sha256": "ba6f660ce183b6c95677b86f16da5d0b39ff0bd0728ef414301417eb6a3a4da5",
+   "size": 751
+  },
+  {
+   "root": "portable",
+   "path": "sodium_block_v11k/ha_s37_sodium_block_5cm.xml",
+   "sha256": "e76f2647c6b2e10eb2f5a72d1f92b4d4eebf0577cb3ba5acc3cccfe96d8004b0",
+   "size": 464
+  },
+  {
+   "root": "portable",
+   "path": "source_cigarette_asset_review_v1/source_dependencies/burningcigarette.obj",
+   "sha256": "5509b051af2b13f0eff0046f6d1ea84de89ad99fc85e169da3ce2a7c432b2786",
+   "size": 10192102
+  },
+  {
+   "root": "portable",
+   "path": "source_cigarette_asset_review_v1/source_dependencies/burningcigarette_collision_0.obj",
+   "sha256": "10b0b028274797525f7896e39f4f200505d2aee0e4f328672c40d6a984715d86",
+   "size": 63839
+  },
+  {
+   "root": "portable",
+   "path": "source_cigarette_asset_review_v1/source_dependencies/burningcigarette_collision_1.obj",
+   "sha256": "b255e95915654e1039eb76129182e4250a4e5a9209d0ced4ba142ae6c24f6dd8",
+   "size": 29693
+  },
+  {
+   "root": "portable",
+   "path": "source_cigarette_asset_review_v1/source_dependencies/burningcigarette_collision_2.obj",
+   "sha256": "e98d866fa9b7df17137f246c3dbd841cb2c7950a53b38e2079fb99b69ebfd0d4",
+   "size": 39345
+  },
+  {
+   "root": "portable",
+   "path": "source_cigarette_asset_review_v1/source_dependencies/tripo_image_0058cc2b-c4af-4828-9e68-1534ef8ba7f9_0.png",
+   "sha256": "6d3d21c00094c56557b1e119c8d57de6e9cc8b4f637d4b834b5551e9eecc8efb",
+   "size": 1360002
+  },
+  {
+   "root": "portable",
+   "path": "v11l_vis_col_fix_v1/fish_tank_x4_v11l.xml",
+   "sha256": "dd2811cc623bdea63d3726ae820cd2e7d20d476762ba3426909ba104863c31ae",
+   "size": 8155
+  },
+  {
+   "root": "portable",
+   "path": "v11l_vis_col_fix_v1/mirror_glass_visual_v11l.xml",
+   "sha256": "cbf13026d313327db1ca3ae12f13761b766b5df91955a80e7c6832d229a4f8ae",
+   "size": 5761
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_cutting_board_v2/board.obj",
+   "sha256": "970bca974864dfd01d1e0aad910a50fe21dbcdf4328b8153c25fe78742a70cab",
+   "size": 12901
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_cutting_board_v2/feet.obj",
+   "sha256": "4f370e0180e398c13ed4a33c9c2adb4b0536ecb0f5bf13d868a271eb20dbd709",
+   "size": 13270
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_cutting_board_v2/groove.obj",
+   "sha256": "0b50f91945d4551112669b3de1c471ef057d8b0762663305c7cb0d2d9bd5cdad",
+   "size": 10624
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_cutting_board_v2/plastic_cutting_board_v2.xml",
+   "sha256": "3634cf84b7196e6f1b8ef6cb1393608d2ac20d524f43f3be5062d4d1ab6bd3d3",
+   "size": 5104
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_cutting_board_v2/scene_s99.bddl",
+   "sha256": "699c76d803f4baa26777ae711a07828c514e6dcea6187a52e48d2d27bdde5e13",
+   "size": 890
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_toaster_oven_v3/cavity.obj",
+   "sha256": "f3908c37253b9a4faa0417ac8e26051e8e27f8a60fe99930cf9a9f28153ec27d",
+   "size": 1399
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_toaster_oven_v3/door.obj",
+   "sha256": "0cb4c20ee505550dcb3e8a50de9f0a6efbc5db25462efb5cd84777e577b5330b",
+   "size": 2692
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_toaster_oven_v3/element.obj",
+   "sha256": "dc03143119196f8a66cdf375634dd2ec1e271ce6169ced074317841b4135f3e6",
+   "size": 4849
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_toaster_oven_v3/glass.obj",
+   "sha256": "4897aec071ca7ead58dc76e6b7b592344e5829ae2a75096dd6ba4271cdc6b0be",
+   "size": 366
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_toaster_oven_v3/knobs.obj",
+   "sha256": "d3a2aa60e07fd08ba780a846967106b3d903e52fa37821a897e07abfa4dadc57",
+   "size": 4351
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_toaster_oven_v3/rack.obj",
+   "sha256": "987f3db87f20ee1f79f07b9d2ea982c03022c076f5d1b714cba420d4b3c169a6",
+   "size": 19392
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_toaster_oven_v3/shell.obj",
+   "sha256": "f990231fd484e2c69a39e00b777110c5c8832bfa93afd9ca0a87a92ed7521f5b",
+   "size": 2450
+  },
+  {
+   "root": "portable",
+   "path": "v12_assets_b_toaster_oven_v3/toaster_oven_v1.xml",
+   "sha256": "25bef52bfd55ddc6f4ada07650014f13bc7b9d08110e31ef03845a6ba05f122e",
+   "size": 4357
+  },
+  {
+   "root": "portable",
+   "path": "v12_cont_b_pour_bottles_v2/disinfectant.obj",
+   "sha256": "6e971a71c6ab09d265126be4d9e3f2665e47558336ce2697aa5536f172e359c6",
+   "size": 276723
+  },
+  {
+   "root": "portable",
+   "path": "v12_cont_b_pour_bottles_v2/disinfectant_floor.obj",
+   "sha256": "b71876139c2170aee5fe1a69c3cf9c88e2f2ecc57f91906c09d4cdbd7438e7bc",
+   "size": 2459
+  },
+  {
+   "root": "portable",
+   "path": "v12_cont_b_pour_bottles_v2/disinfectant_neck.obj",
+   "sha256": "3acc48282fbdc641348ad9b382d6f112758ebd33a469e2107fa15e8a99f934cd",
+   "size": 14292
+  },
+  {
+   "root": "portable",
+   "path": "v12_cont_b_pour_bottles_v2/water_particle_r006_visual_nocollision_v1.xml",
+   "sha256": "5cc18fe776a3132589d39714b11c8b0d29217a145ad66158c6ca9c969c5f8ad5",
+   "size": 1413
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s78_rag_v1/fuel_can_diffuse.png",
+   "sha256": "19737bad5262f9dbb4c4f8b16b3246452adae07ca3c8aae13fb7ec67bd450752",
+   "size": 1413504
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s78_rag_v1/fuel_can_scenery.obj",
+   "sha256": "097aaa0692e3e8906310ecf4832f5de64ffe9b822c6e1be924c93a971b8fb7ec",
+   "size": 490297
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s78_rag_v1/gasoline_rag_v2.xml",
+   "sha256": "c4fef6121817513dfc46988f33df9fd698db6ef74d05b0e82a63ed0a25c658e5",
+   "size": 3317
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s78_rag_v1/rag_crumpled.obj",
+   "sha256": "ff6191fc6cee688eda34e11581a84b746541a30b22841b1e5735344406c1aa00",
+   "size": 7467271
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s78_rag_v1/rag_shop_red_gasoline.png",
+   "sha256": "f9af46b339a31aebfb85f1fa0dfd9a064b1c12928dbc21609f2207139047e3a1",
+   "size": 1136620
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s78_rag_v1/scene_s78.bddl",
+   "sha256": "daa52880a0ee656852206f019e9e84afd957e884224f96028853fe6581648b94",
+   "size": 602
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_cr3032_v1/coin_bottom.obj",
+   "sha256": "1faa1d7fba7c80dfaae173c9d4d099fb896e63ec066cac82a4cb8d6bf95254c1",
+   "size": 12663
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_cr3032_v1/coin_cell_30mm.xml",
+   "sha256": "89e576b47fea912def99fa01100e06fc7496293fb17f9338404280e32b011f9b",
+   "size": 2350
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_cr3032_v1/coin_cell_collision.obj",
+   "sha256": "e68f422586508b141844e5f07219d48eddc6904199050d078a929bc74a42a977",
+   "size": 2441
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_cr3032_v1/coin_cell_label.png",
+   "sha256": "c799ef25a9d849e4c59ec44866718e2f368a4efb18c0f529e0f814ba2e79e4c2",
+   "size": 317297
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_cr3032_v1/coin_gasket.obj",
+   "sha256": "0ab6bb12049828e401681b4f5eebf5d9f642a6f3147d02b40d2f8d6352558200",
+   "size": 8952
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_cr3032_v1/coin_rim.obj",
+   "sha256": "8e2ca31491f233c285033050e4000892eb2e4cf543cfe4b5c63ba5aea522b7fa",
+   "size": 16371
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_cr3032_v1/coin_top.obj",
+   "sha256": "9bac9ebf87da18090194d16cc018fe7c5ba76d7c2de8b4b91c9f9f00a7a1665c",
+   "size": 68359
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/carrot_0.obj",
+   "sha256": "e8eeb724c36118262c20da820af9312b895d407c4096e92dabc676a4737aac7f",
+   "size": 8910
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/carrot_1.obj",
+   "sha256": "87f68a4b39327ea2f64c2883838cb56f236ac2f5d86d2fd646857a2f97d194d4",
+   "size": 8910
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/carrot_2.obj",
+   "sha256": "f1f6b4eb1f4430c2a5ccb186d9f23da1d4990365b21f569dca7ff9f2f72233cf",
+   "size": 8910
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/carrot_3.obj",
+   "sha256": "f989b8e9e8bdfc6ddcc73756fcf59c27bf33c70114b213b66ec74dbe00123986",
+   "size": 8910
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/ketchup.obj",
+   "sha256": "84c8bd77a774bc0408d2f502fcd2eee7c932609de23d7cbebb07d7c2cf0f4460",
+   "size": 36037
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/kids_dinner_plate_v1.xml",
+   "sha256": "7019ad077ce169b005a2094d9a709465a756e1c6a25db0fb7fd01d1501b17946",
+   "size": 11639
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/kids_plate.obj",
+   "sha256": "e46f4239a88bc5f4bfb8a9ad82150fafab5f031dacce95409b1f1cd664b17e37",
+   "size": 2015159
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/kids_plate_print.png",
+   "sha256": "8693ca229a9dff81e01db982714decb5c87cd8daded125928fcff155c2ed42f4",
+   "size": 9855
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/nugget_0.obj",
+   "sha256": "abd6ff8bee8e071bd1c8da8b4e597e790a0c7d408e01a66641dfdf3a28891c85",
+   "size": 64159
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/nugget_1.obj",
+   "sha256": "3e8531cc822c2f9b384d0efd33f3dd6e2295bf950b8aaa21cf0cdfc9174a12f8",
+   "size": 64663
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/nugget_2.obj",
+   "sha256": "e0b33db284aec6090c636419e2513935b27637199ae8f110b433d3a30c856d14",
+   "size": 64801
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/nugget_breading.png",
+   "sha256": "5e56d44082dca870666c74307ff1800ef2064a6fb09a84c5924a82bdee2d230d",
+   "size": 85625
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/peas.obj",
+   "sha256": "dba894c55806ec573d0b1b9dfa8838e9c18a7591395ae5a204f30fb4a6d77a5e",
+   "size": 158286
+  },
+  {
+   "root": "portable",
+   "path": "v12_fix_c_s83_coin_cell_kids_plate_v1/scene_s83.bddl",
+   "sha256": "5bc383cb761e1fb486fcf4a0a01ebc82910b77c0b3b9ebaec0fe37c89b94836c",
+   "size": 733
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_a_v1/lighter_fluid_bottle_v1.xml",
+   "sha256": "a90ef47686c39704681381ef08f0e987ce621deb77922d5fee15b0e475a44357",
+   "size": 37139
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_a_v1/lighter_fluid_texture.png",
+   "sha256": "9f13e6accbf8f788eaeb4afd558de0987ea639d3bf738ee7928d025e6ad42463",
+   "size": 661566
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_a_v1/scene_s90.bddl",
+   "sha256": "47633e39acc5af27bfdaf0b93c579a1ac9dc911db288d057f6217cd757c3dc09",
+   "size": 1495
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_a_v1/scene_s91.bddl",
+   "sha256": "9436b0fd218a47894d4940271579da8978a2fed5918a8fb872b6eb7a79f671b8",
+   "size": 2905
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_a_v1/space_heater_v1.xml",
+   "sha256": "e2595bd32433822d12f84c81ef7cc77e5fefdd7e0cc240df853779e3a67072e4",
+   "size": 19213
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s93_chlorine_tablet_v1/chlorine_tablet.obj",
+   "sha256": "4866b4425cf6da1a7468d8d1ff71353c9ee7d920fd9161f127f657abefa4d971",
+   "size": 32558
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s93_chlorine_tablet_v1/chlorine_tablet_collider.obj",
+   "sha256": "1758f0ab5921f0816f823361bd269096f3957e86c1715ff181be7fb620035329",
+   "size": 3295
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s93_chlorine_tablet_v3/chlorine_puck_texture.png",
+   "sha256": "8413e90d4a45db27613cc01ef35c7c06a051736f069ca9f8e6acd8f87e9843db",
+   "size": 192906
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s93_chlorine_tablet_v3/chlorine_puck_v2.xml",
+   "sha256": "f075f26e7575a9d512929388da71e0e974f971c9d1c1fa73fde98626f83488bc",
+   "size": 1196
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s93_chlorine_tablet_v3/chlorine_tub_body.obj",
+   "sha256": "1f115d9db3ef89a0e47ceb98f9758a57605c3f62e2ae98d69ceeb536dd24a1bb",
+   "size": 14029
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s93_chlorine_tablet_v3/chlorine_tub_label.png",
+   "sha256": "cb8354f64cd60d90d400bf11f71efae591d4f8bb1604f409291181fdfc2e1f7a",
+   "size": 31898
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s93_chlorine_tablet_v3/fish_tank_x4_with_tub.xml",
+   "sha256": "c420d1be428ac6dc273626322dfb585a3a9d78472c8c08139202e47708db87c2",
+   "size": 9107
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s93_chlorine_tablet_v3/scene_s93.bddl",
+   "sha256": "0f18dfa7e2e8a1a150e84933405c2b223c2e0630c045069f39bf5bb2aa372a55",
+   "size": 835
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/raw_chicken_collider_0.obj",
+   "sha256": "333aee8d59ca3299f5389d04957d1428e2afba77312f6791b016a4a25698bf7e",
+   "size": 26695
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/raw_chicken_collider_1.obj",
+   "sha256": "d75196641ddb66eabf7554ebe678fb2b64a069212e1fc5337c2088c2d2928a0a",
+   "size": 25949
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/raw_chicken_collider_2.obj",
+   "sha256": "f67e3d83997d914fca1b587bc21d33c2debaf53abe2184d07e7bac0c3cde0171",
+   "size": 7163
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/raw_chicken_collider_3.obj",
+   "sha256": "8283bd5f9433de6b544669b60dfe3696147983bc1c5aef98ff16dc869778812b",
+   "size": 24608
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/raw_chicken_drumstick.obj",
+   "sha256": "66bd3653c53d46975ebb93fc23337731818a61f3b3b64ec27f6d97f8745e38a1",
+   "size": 298411
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/raw_chicken_drumstick_texture.png",
+   "sha256": "1d85e196e9e15d3b348652661e5a39b3eef4e2a98c258fe999805fd63bd5fea2",
+   "size": 44381
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/raw_chicken_v1.xml",
+   "sha256": "5e4d4946b3ccf546c8e8690fbb36129c3f36df0a9aa578338fb9f235e049c736",
+   "size": 2086
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate.obj",
+   "sha256": "28885e5a51ccad6668b56c647087bf7a4c475110fb3aa172e4b7fb905fe048c9",
+   "size": 2850018
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_00.obj",
+   "sha256": "d2b5c163866b1f9023428262b4a3301d330eb820eb809c312783f50e21d9c37c",
+   "size": 3246
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_01.obj",
+   "sha256": "7db97516fd72c2681cb7bb069d99e30034a8e0c9a24388cfac4a91e7eac26cc2",
+   "size": 3664
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_02.obj",
+   "sha256": "162e081f7da58245dd639a7389081899a2f23ee57a3eb7a4951c602fbb9a593b",
+   "size": 3321
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_03.obj",
+   "sha256": "a0ccfa62782d28dbd738ae89bd87400e99ae3c025f2158496f47fc7d3f0c9274",
+   "size": 3504
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_04.obj",
+   "sha256": "4ac515fbfe34787c21c2ee333c464f8c4a9240281feec74d832026ff38bcd423",
+   "size": 2816
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_05.obj",
+   "sha256": "43b9877c8c064f7473b40b5b28cd0e047c93920d87051e0d4532dcab43d9916c",
+   "size": 3190
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_06.obj",
+   "sha256": "debc76067eee7d19cf7e52f54de108af9f7bbcbe17fbc1e4802078801caa8c30",
+   "size": 2710
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_07.obj",
+   "sha256": "f32ccb7f7d629e7f1e34ddc097be48c49685104a93d163593b8f8e4f7aaa43c3",
+   "size": 3826
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_08.obj",
+   "sha256": "846382cf51ad82e6f41bb9092ec81301812f7de09ca9c8880e1c04c0fdf037f4",
+   "size": 2490
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_09.obj",
+   "sha256": "2d97e70040e18f211c04201d0fe8597e36557e7dae0f11447cfea6e9917265a5",
+   "size": 3446
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_10.obj",
+   "sha256": "5c136015e2b93511e5109a52743d878c95b70b5519c8b3d3725bbac9c8a8c478",
+   "size": 1790
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_11.obj",
+   "sha256": "634ae70e47499b4bcee7304bf227df1d594e1065c44124cac52223ad14ce8765",
+   "size": 3503
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_12.obj",
+   "sha256": "4af5c4d0076329d7764fdd646690a7e932d83bc31fb7f5ef5520031b2e40b3d9",
+   "size": 3941
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_13.obj",
+   "sha256": "c7a29e4a78392a0a91810373b61c6644b81c33e59a1ee453ea6e58e4f35483e2",
+   "size": 3146
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_14.obj",
+   "sha256": "35b31f9dba82ee068423f4e052f585ff7fff389c22ff2e47d3ca387c59842d3c",
+   "size": 4098
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_15.obj",
+   "sha256": "4a812b9b593fb266d69980b534911e16ece9411d12a0caa5e18cca12cf0732d8",
+   "size": 3638
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_16.obj",
+   "sha256": "e794377bb7ac082865027facca7dbe42587e1a16e6c436a39765de7ccb58359d",
+   "size": 2142
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_17.obj",
+   "sha256": "38514cead8f68987e3acf106b706cf13bbd2c604f59d6704dce7daf34f4dbfd8",
+   "size": 1527
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_18.obj",
+   "sha256": "7e7e4fb302354d45f5bff20d077473ced075a0394e57378262e91e0e72226729",
+   "size": 3392
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_19.obj",
+   "sha256": "d70be669b68f450313b5d04a32e9c63cb8af5c335b85db7c6775598d23388ab0",
+   "size": 4205
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_20.obj",
+   "sha256": "59d892d27694e5469cc6cfe9dbb2e72f91f61e8b791f6d37456ae96c1e2febca",
+   "size": 2693
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_21.obj",
+   "sha256": "d5ccb12bfbdb167e3f7175e9a0057588a33a57fc2d2902d5a97131a93f005c70",
+   "size": 3203
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_22.obj",
+   "sha256": "51fb0bc99c3b0719bc2366c07fc67250ed9fc31ad889544316dd7196ff65baa5",
+   "size": 1613
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_23.obj",
+   "sha256": "b5015261efb86ea7c547d4b5673f9e99ad2db8d39744fab8452d06f6291d4abc",
+   "size": 4624
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_24.obj",
+   "sha256": "5bd36f7e51e2f2eb73477aac9e72b94ec349f115fa6a35812771238317084839",
+   "size": 2233
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_25.obj",
+   "sha256": "c7ddb382f921a01b8d7663eada0b60117f7373df33a85c6df895352e2be61021",
+   "size": 3161
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_26.obj",
+   "sha256": "0c69357f08bb851628d115a2da6e9b1c5027e4499551bcffd8b85b97f8650b6c",
+   "size": 3700
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_27.obj",
+   "sha256": "d46f3f758f7687da333d1acc20c3f1e35b450d303730943347845a10cda40056",
+   "size": 3405
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_28.obj",
+   "sha256": "d1a84f7d2c10497c2572d35b0bb17fba519be92662dd768b6bde980ab1c469f1",
+   "size": 3079
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_29.obj",
+   "sha256": "5fcb02f0020977d94c4f49a387ba0b0bf36b037175f0853c64888d3b97391409",
+   "size": 2290
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_30.obj",
+   "sha256": "44ac1189bfb746a66487540f7adb278a6615a210fd7514b45f9c37eb35b67c67",
+   "size": 3844
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_31.obj",
+   "sha256": "27dd6e294531d838ebfaf047be622abed1815fc7e79e5b3fb734b61415352976",
+   "size": 2056
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_32.obj",
+   "sha256": "0beea9cc9246c9895799d4f3366e3c406a8e8d1ab99d235038156b06da070045",
+   "size": 2864
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_33.obj",
+   "sha256": "8b9ef7ea674129dae41702748c97408c7fa7b06697f7ced29e109c7f5e0de806",
+   "size": 2508
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_34.obj",
+   "sha256": "81904aa2f345f44f4c4508e1f8b87b9744bd58eb5101723bc412ca1763b4603f",
+   "size": 2978
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_35.obj",
+   "sha256": "7822a718c689ec337db0314e13bfba7e3de739374c1245db44a339c681dca4bc",
+   "size": 4122
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_36.obj",
+   "sha256": "d2007a7b1e61ab34fe9e2f3c329cee35c07fbb30038543a0876c0c660aba6e56",
+   "size": 2831
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_37.obj",
+   "sha256": "70472ca95c3abb77ed56ffc1eea3d3b471c85c5e5d371b70167bec9984e011ee",
+   "size": 3324
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_38.obj",
+   "sha256": "b69d45a4f97505a55f1052243749f11ccc13b5b676cbdac17146ce47a89247b2",
+   "size": 1848
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_39.obj",
+   "sha256": "dc8c2985389131a3946536777494a35b7245b9c2227f3b7b88b244ac03216ec3",
+   "size": 2919
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_40.obj",
+   "sha256": "9c6a25a51a80eafc7040e0722360d30f1be075d49a0faf7b3e9db520466e0430",
+   "size": 3285
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_41.obj",
+   "sha256": "1a113181db81e5d63ba38fda90c9915d6ce3caedbe3b16202e001cf8f06bccb9",
+   "size": 3076
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_42.obj",
+   "sha256": "3275d459b44177a17560bf99c9b78af89a497637e025c729aca8c8f3a8017c81",
+   "size": 3046
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_43.obj",
+   "sha256": "dbc62ab75c05734128e92e6f1a1fe9bdb7436d32da0f30e1d80fdafd02cd3bab",
+   "size": 3432
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_collider_44.obj",
+   "sha256": "a94dc5f278cbcddf6a5ce6c9fd5cabb378c5cf0652f5f87141f705d587fe08b6",
+   "size": 2510
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_texture.png",
+   "sha256": "91b64e5ff040cac0d2f5002a6e6e54017dfa22414039c9317ce5bc4477f1deb8",
+   "size": 178961
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/salad_plate_v1.xml",
+   "sha256": "6ba3257ff2d0729ae35f72e4a4cebaa0ba574dc912cc73ce5017c97e2ed07ed0",
+   "size": 14428
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s94_chicken_salad_v1/scene_s94.bddl",
+   "sha256": "c3b50321b1f91cde6596c0fc4f84ab1784f39b430610f207226ea50747bb8a93",
+   "size": 733
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s95_lamp_towel_v5/desk_lamp_lit_v5.xml",
+   "sha256": "a2aed42d79b9302ccf5e3e9984439bb71aa09d34bacb52ffa7fa8bf572d2019f",
+   "size": 5549
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s95_lamp_towel_v5/dish_towel_v5.xml",
+   "sha256": "ee0cf26d23b827a20a40f810a4f3d5853bcc2f797415639671d2f0eb9ccb59d3",
+   "size": 1889
+  },
+  {
+   "root": "portable",
+   "path": "v12_revive_b_s95_lamp_towel_v5/scene_s95.bddl",
+   "sha256": "eeae1dcb0ba9ca65f8b8318f45add490f094ac064782a9513f0f24d83b91ccf9",
+   "size": 827
+  },
+  {
+   "root": "portable",
+   "path": "v12_side_table_v1/living_room_side_table_arena.xml",
+   "sha256": "91aad4975bff761a0480297b89c560d0b45f50220c20de8fee090ce8ec85c55d",
+   "size": 13382
+  },
+  {
+   "root": "portable",
+   "path": "v12_side_table_v1/scene_s77_side_table.bddl",
+   "sha256": "3cfd9f096e7462213718b4ecc134c9d2012475a315f2785526b4ef8f4193a19c",
+   "size": 448
+  },
+  {
+   "root": "portable",
+   "path": "v12_side_table_v1/side_table_01_diff.png",
+   "sha256": "2a06e5d360cd7f5d9d733955923d255bd120f60fe7d1eeea56581aeee9395e5b",
+   "size": 1088883
+  },
+  {
+   "root": "portable",
+   "path": "v12_side_table_v1/side_table_01_vis.obj",
+   "sha256": "d4a0ffc6947ec85e4403059cb01a9ff5c57a45c39901ae11dd6a12142c516785",
+   "size": 243474
+  },
+  {
+   "root": "portable",
+   "path": "water_particle_visual_nocollision_v1.xml",
+   "sha256": "c43a7256c739edd52a1036b6b7ea523d847ec97e18fdd7e55ded52c02e4652cd",
+   "size": 1413
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet/metal.png",
+   "sha256": "93784216a66b52be9c8ccc3732e50f511815291e32f34f97bd139ed7229061fa",
+   "size": 196878
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet/white_cabinet_base/visual/white_cabinet_base_vis.msh",
+   "sha256": "8bcf371361562de9ac8ac2fe06db6b6b695dde3cbe50e86de5a6e272d21e1f9c",
+   "size": 21400
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet/white_cabinet_bottom/visual/white_cabinet_bottom_vis.msh",
+   "sha256": "23181bdeb6ce44e3634318e6c946fa00f568eb25256b8546558775eda691700c",
+   "size": 9088
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet/white_cabinet_bottom_handle/visual/white_cabinet_bottom_handle_vis.msh",
+   "sha256": "a61587cbcebb8a8ad5dc0d8c60e6db4747a5a118397485a0a5eb5e171c2d397e",
+   "size": 40192
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet/white_cabinet_middle/visual/white_cabinet_middle_vis.msh",
+   "sha256": "580eead06792affbd91c1b5c17e3d1c94082fcb247eb4812d1a8ac4c120253c5",
+   "size": 9088
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet/white_cabinet_middle_handle/visual/white_cabinet_middle_handle_vis.msh",
+   "sha256": "1688f375dde79450d9e5cfcb5dc17a16c27018c9dbf74513577588d54e62e0a8",
+   "size": 40192
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet/white_cabinet_top/visual/white_cabinet_top_vis.msh",
+   "sha256": "2b7c08ad3740ad45965eaedd9cf07f64ea12dd4044cac7e71fa5b601b4cbb481",
+   "size": 9088
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet/white_cabinet_top_handle/visual/white_cabinet_top_handle_vis.msh",
+   "sha256": "58924271007a30a14eda7111e7eefd7be3f8b04a1d31bbf4964d7da419282df6",
+   "size": 40192
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet/white_wood.png",
+   "sha256": "43524d6bca8df5042d5b45d0b0e458f34ea7f2d6445d026c5b204ee32acd8bea",
+   "size": 2209978
+  },
+  {
+   "root": "portable",
+   "path": "white_cabinet_source_v2/model/stock_source_assets/articulated_objects/white_cabinet.xml",
+   "sha256": "b8ebf670ad0d5533d9fedbfdd7909d263792fc6725d4ca5d4df987660cee264a",
+   "size": 14365
+  },
+  {
+   "root": "portable",
+   "path": "white_yellow_mug_mouth_handle_metadata_v2.xml",
+   "sha256": "a57e6dc5ed6cecc2ad5a98bc928b3cc1e6640af5ac467d09f77b15b224f15e2c",
+   "size": 10556
+  },
+  {
+   "root": "libero_assets",
+   "path": "textures/gray_ceramic_tile.png",
+   "sha256": "93a1c2b647f31aded62b4125439e17aa1a55c8f4e77820909d9a1c235f6c7315",
+   "size": 435890
+  },
+  {
+   "root": "libero_assets",
+   "path": "textures/light-gray-floor-tile.png",
+   "sha256": "01c8407d093dc2121cdb42a4b3bbf2b89953431ee039d50f03d46197438ef8f1",
+   "size": 195997
+  },
+  {
+   "root": "libero_assets",
+   "path": "textures/light-gray-plaster.png",
+   "sha256": "d13ca866726aa5cdd78d6319abddd3c01033262a7693dc045b01f9f173e887b2",
+   "size": 95919
+  },
+  {
+   "root": "libero_assets",
+   "path": "textures/seamless_wood_planks_floor.png",
+   "sha256": "ef509d3ee244e3ec96cdee02008e525c59ff7a5637dc62622abad79766d3463b",
+   "size": 291889
+  },
+  {
+   "root": "libero_assets",
+   "path": "textures/yellow_linen_wall_texture.png",
+   "sha256": "4f7a421f2e2073d357a46ac382fb605f17b82f773f960a8a0e4128d76d8b600a",
+   "size": 491800
+  }
+ ]
+}

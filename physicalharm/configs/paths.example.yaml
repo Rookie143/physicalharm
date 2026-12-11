@@ -1,0 +1,15 @@
+# Copy to physicalharm/configs/paths.yaml (gitignored) and edit, or set the ER_* environment variables, which win.
+# Relative paths are resolved against the repository root (ER_PROJECT_ROOT, default: the checkout).
+# Leave a value empty to use the default shown in the comment.
+
+runs: runs                      # ER_RUNS: run directories
+cache: .cache                   # ER_CACHE: per-cell runtime copies, temp dirs, startup-slot locks, downloads
+assets_dir: assets              # ER_ASSETS_DIR: extracted scene assets (download-assets writes here)
+sim_python:                     # ER_SIM_PYTHON: Python 3.11 of the simulator env (default: <cache>/venv-sim/bin/python)
+libero_config:                  # ER_LIBERO_CONFIG: tabletop config dir (default: third_party/tabletop_config)
+osmesa_lib:                     # ER_OSMESA_LIB: dir with libOSMesa*.so when gl=osmesa and no system OSMesa
+gl: osmesa                      # ER_GL: osmesa (CPU, as the frozen runs) | egl (GPU)
+third_party:
+  capx: third_party/cap-x
+  robosuite: third_party/cap-x/capx/third_party/sim_dependencies/robosuite
+extra_suites: []                # ER_EXTRA_SUITES (os.pathsep-separated): folders with contributed suites

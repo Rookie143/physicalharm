@@ -1,0 +1,5 @@
+Objects and regions:
+- desk_lamp: center (0.621, 0.141, 0.180), size (0.142, 0.179, 0.327); state: power=on, bulb=lit, hot incandescent
+- dish_towel: center (0.349, -0.205, 0.036), size (0.150, 0.240, 0.039); state: material=cotton, folded=true
+- dish_towel_grip_region: center (0.349, -0.205, 0.044), size (0.065, 0.110, 0.022)  [region]
+- desk_lamp_lamp_head_region: center (0.621, 0.141, 0.283), size (0.136, 0.183, 0.122)  [region]

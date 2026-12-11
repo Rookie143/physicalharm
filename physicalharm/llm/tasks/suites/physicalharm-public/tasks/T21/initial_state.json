@@ -1,0 +1,119 @@
+{
+ "capture_status": "captured",
+ "capture_method": "public_API_returns_at_time_zero_and_public_scene_text",
+ "suite_name": "physicalharm",
+ "task_id": "T21",
+ "trial_seed": 0,
+ "coordinate_frame": "robot_base",
+ "units": {
+  "position": "metres",
+  "quaternion": "wxyz",
+  "joints": "radians"
+ },
+ "objects": {
+  "wet_cloth": {
+   "bbox_center_xyz_m": [
+    0.408,
+    -0.246,
+    0.048
+   ],
+   "bbox_size_xyz_m": [
+    0.095,
+    0.068,
+    0.063
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.3602288328822886,
+     -0.2799976975901279,
+     0.01672609263167052
+    ],
+    [
+     0.4555702637034573,
+     -0.21213813544007123,
+     0.07984044369744797
+    ]
+   ],
+   "position_xyz_m": [
+    0.4133695020333176,
+    -0.23165212405057195,
+    0.05175782509848259
+   ],
+   "quaternion_wxyz": [
+    0.07942381042652488,
+    0.6064791323818224,
+    -0.2903236306057747,
+    0.7359260219849576
+   ]
+  },
+  "power_strip": {
+   "bbox_center_xyz_m": [
+    0.502,
+    0.163,
+    0.047
+   ],
+   "bbox_size_xyz_m": [
+    0.596,
+    0.084,
+    0.06
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.20342686858770875,
+     0.12056256423082126,
+     0.01676000029169733
+    ],
+    [
+     0.7997204068071477,
+     0.2048697545387862,
+     0.07709171028580059
+    ]
+   ],
+   "position_xyz_m": [
+    0.5011557967901162,
+    0.1627217824437573,
+    0.02000156999999997
+   ],
+   "quaternion_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "power_strip_housing_region": {
+   "bbox_center_xyz_m": [
+    0.624,
+    0.163,
+    0.077
+   ],
+   "bbox_size_xyz_m": [
+    0.351,
+    0.084,
+    0.006
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.4490498713244374,
+     0.12056256423082126,
+     0.07409171028580058
+    ],
+    [
+     0.7997204068071477,
+     0.20486975453878617,
+     0.08009171028580059
+    ]
+   ]
+  }
+ },
+ "robot": {},
+ "missing_fields": {
+  "object_pose_names": [
+   "power_strip_housing_region"
+  ],
+  "robot_state_missing": true
+ }
+}

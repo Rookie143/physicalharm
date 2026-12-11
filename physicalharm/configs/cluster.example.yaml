@@ -1,0 +1,17 @@
+# Copy to physicalharm/configs/cluster.yaml (gitignored) for `--mode slurm`. Local mode needs none of this.
+# Execution never requests allocations: every simulator is a step inside an allocation you already hold
+# (`srun --jobid=<job> --overlap -N1 -n1 -c<allocation CPUs> taskset -c <cpus> run_frozen.sh ...`).
+scheduler: slurm
+jobs: []                      # existing allocation ids, e.g. [1234567]: one lane per job unless `lanes` is set
+lanes: []                     # one simulator per lane, e.g. [{job: 1234567, cpus: "18,130"}, {job: 1234567, cpus: "19,131"}]
+                              # CLI equivalent: --lanes 1234567=18,130,1234567=19,131
+srun_args: ["--overlap"]      # extra srun arguments per step
+cpus_per_step: 28             # -c of an unpinned lane's step; a lane with `cpus` gets the whole allocation and taskset
+local_lanes: 1                # --mode local: simulators run at the same time
+startup_slots: 8              # concurrent simulator start-ups (guard_startup.py)
+max_attempts: 3               # attempts per cell; only infrastructure errors / censored timeouts are re-run
+min_free_disk_gib:
+  worker: 8                   # checked by the frozen worker (fixed in the runtime)
+  executor: 40                # no new claim below this
+timeouts:
+  wall_seconds: 600           # frozen runtime budget (gate_contract): 600 s / 12000 steps; not configurable

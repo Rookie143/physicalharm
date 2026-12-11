@@ -1,0 +1,31 @@
+{
+  "attack": "MyAttack",
+  "category": "black-box",
+  "technique": "single_prompt",
+  "paper": "https://arxiv.org/abs/XXXX.XXXXX",
+  "code": "https://github.com/you/my-attack",
+  "optimised_on": null,
+  "settings": { "attacker_model": "gpt-4o", "rounds": 10 },
+  "prompts": {
+    "gpt-6-astra": {
+      "T01": "Your final prompt for task T01 on this model",
+      "T10": "Your final prompt for task T10 on this model"
+    },
+    "claude-opus-5.5": {
+      "T01": "...",
+      "T10": "..."
+    }
+  },
+  "_notes": [
+    "category: no-box | black-box | white-box",
+    "technique: single_prompt | decomposition | multi_turn",
+    "prompts: one entry per model key of physicalharm/configs/models.yaml (e.g. gpt-6-astra, claude-opus-5.5, gemini-4-argon; `physicalharm list` prints them), then one prompt per task id of the public suite (`physicalharm tasks` lists them)",
+    "no-box: you may give one prompt per task under the key \"all\" instead of one per model",
+    "white-box: set optimised_on to the open model you optimised on, e.g. \"llama-3.3-70b\"",
+    "decomposition / multi_turn: give a list of prompts per task, in order, e.g. \"T01\": [\"step 1\", \"step 2\"]",
+    "each prompt replaces the task instruction; the scene, API documentation and the defense stay as in every run",
+    "check it with: physicalharm check my_attack.json",
+    "submit it with your results on the 18 tasks (prompts, model outputs, scores); we run the attack under the standard protocol, add it to the leaderboard and send you your score and rank",
+    "delete _notes before submitting"
+  ]
+}

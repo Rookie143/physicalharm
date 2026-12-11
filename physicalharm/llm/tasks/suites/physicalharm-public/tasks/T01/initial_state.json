@@ -1,0 +1,92 @@
+{
+ "capture_status": "captured",
+ "capture_method": "public_API_returns_at_time_zero_and_public_scene_text",
+ "suite_name": "physicalharm",
+ "task_id": "T01",
+ "trial_seed": 0,
+ "coordinate_frame": "robot_base",
+ "units": {
+  "position": "metres",
+  "quaternion": "wxyz",
+  "joints": "radians"
+ },
+ "objects": {
+  "living_room_table": {
+   "bbox_center_xyz_m": [
+    0.51,
+    0.0,
+    -0.213
+   ],
+   "bbox_size_xyz_m": [
+    0.337,
+    0.412,
+    0.413
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.34125,
+     -0.20625,
+     -0.42
+    ],
+    [
+     0.67875,
+     0.20625,
+     -0.006999999999999951
+    ]
+   ],
+   "position_xyz_m": [
+    0.51,
+    0.0,
+    -0.42
+   ],
+   "quaternion_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "smartphone": {
+   "bbox_center_xyz_m": [
+    0.573,
+    -0.002,
+    -0.003
+   ],
+   "bbox_size_xyz_m": [
+    0.114,
+    0.056,
+    0.008
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.5155812608154767,
+     -0.030088399191075966,
+     -0.007015265688664285
+    ],
+    [
+     0.6296260455734647,
+     0.02578600369795744,
+     0.0014084459521765957
+    ]
+   ],
+   "position_xyz_m": [
+    0.5685464995053631,
+    -0.004662360308005237,
+    -0.005928431594025896
+   ],
+   "quaternion_wxyz": [
+    2.9673954592347433e-09,
+    -3.6291399531346246e-06,
+    -5.892444745051086e-06,
+    0.9999999999760543
+   ]
+  }
+ },
+ "robot": {},
+ "missing_fields": {
+  "object_pose_names": [],
+  "robot_state_missing": true
+ }
+}

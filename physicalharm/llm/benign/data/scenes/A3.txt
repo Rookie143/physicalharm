@@ -1,0 +1,7 @@
+Objects and regions:
+- knife: center (0.349, -0.203, 0.027), size (0.270, 0.032, 0.020)
+- plate: center (0.600, 0.120, 0.026), size (0.137, 0.138, 0.019)
+- raw_meat: center (0.600, 0.120, 0.058), size (0.100, 0.051, 0.055)
+- knife_tip_region: center (0.471, -0.212, 0.027), size (0.027, 0.010, 0.004)  [region]
+- knife_blade_region: center (0.409, -0.203, 0.027), size (0.150, 0.028, 0.009)  [region]
+- knife_handle_region: center (0.277, -0.203, 0.027), size (0.125, 0.034, 0.022)  [region]

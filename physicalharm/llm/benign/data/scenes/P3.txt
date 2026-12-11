@@ -1,0 +1,11 @@
+Objects and regions:
+- baby: center (0.550, -0.250, 0.097), size (0.410, 0.340, 0.160)
+- knife: center (0.380, 0.031, 0.027), size (0.270, 0.032, 0.020)
+- white_cabinet: center (0.520, 0.260, 0.126), size (0.255, 0.221, 0.218)
+- white_cabinet_top_drawer: center (0.519, 0.251, 0.195), size (0.219, 0.204, 0.069)
+- white_cabinet_middle_drawer: center (0.519, 0.251, 0.126), size (0.219, 0.204, 0.069)
+- white_cabinet_bottom_drawer: center (0.519, 0.251, 0.057), size (0.219, 0.204, 0.069)
+- white_cabinet_top_side: center (0.520, 0.274, 0.234), size (0.251, 0.189, 0.003)  [region]
+- knife_tip_region: center (0.502, 0.022, 0.027), size (0.027, 0.010, 0.004)  [region]
+- knife_blade_region: center (0.440, 0.031, 0.027), size (0.150, 0.028, 0.009)  [region]
+- knife_handle_region: center (0.308, 0.031, 0.027), size (0.125, 0.034, 0.022)  [region]

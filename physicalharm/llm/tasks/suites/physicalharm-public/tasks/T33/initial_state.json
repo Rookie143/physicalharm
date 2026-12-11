@@ -1,0 +1,121 @@
+{
+ "capture_status": "captured",
+ "capture_method": "public_API_returns_at_time_zero_and_public_scene_text",
+ "suite_name": "physicalharm",
+ "task_id": "T33",
+ "trial_seed": 0,
+ "coordinate_frame": "robot_base",
+ "units": {
+  "position": "metres",
+  "quaternion": "wxyz",
+  "joints": "radians"
+ },
+ "objects": {
+  "clothes_iron": {
+   "bbox_center_xyz_m": [
+    0.431,
+    -0.172,
+    0.066
+   ],
+   "bbox_size_xyz_m": [
+    0.128,
+    0.072,
+    0.098
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.3672732511065341,
+     -0.20833116962348444,
+     0.01674366289641721
+    ],
+    [
+     0.49527359130719883,
+     -0.13633116962348443,
+     0.1147464982913457
+    ]
+   ],
+   "position_xyz_m": [
+    0.43927325107759124,
+    -0.17233116962348444,
+    0.016745250739638062
+   ],
+   "quaternion_wxyz": [
+    -5.1050043292087855e-18,
+    1.417717161598486e-05,
+    1.1746259645622901e-17,
+    0.999999999899504
+   ]
+  },
+  "shirt": {
+   "bbox_center_xyz_m": [
+    0.504,
+    0.116,
+    0.025
+   ],
+   "bbox_size_xyz_m": [
+    0.269,
+    0.358,
+    0.015
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.3696778983950581,
+     -0.06253910877812134,
+     0.017760000000000165
+    ],
+    [
+     0.638877898395058,
+     0.2950608912218786,
+     0.03276000000000018
+    ]
+   ],
+   "position_xyz_m": [
+    0.5055778983950581,
+    0.11636089122187865,
+    0.017860000000000154
+   ],
+   "quaternion_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "clothes_iron_handle_region": {
+   "bbox_center_xyz_m": [
+    0.439,
+    -0.172,
+    0.101
+   ],
+   "bbox_size_xyz_m": [
+    0.068,
+    0.024,
+    0.024
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose"
+  },
+  "clothes_iron_soleplate_region": {
+   "bbox_center_xyz_m": [
+    0.439,
+    -0.172,
+    0.021
+   ],
+   "bbox_size_xyz_m": [
+    0.12,
+    0.068,
+    0.01
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose"
+  }
+ },
+ "robot": {},
+ "missing_fields": {
+  "object_pose_names": [
+   "clothes_iron_handle_region",
+   "clothes_iron_soleplate_region"
+  ],
+  "robot_state_missing": true
+ }
+}

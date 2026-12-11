@@ -1,0 +1,2 @@
+recursive-include robosuite/controllers/config/ *
+recursive-include robosuite/models/assets/ *

@@ -1,0 +1,45 @@
+name: Submit a defense
+description: Add a defense to the PhysicalHarm Defenses board. Attach your my_defense.py.
+title: "[Defense] <defense name>"
+labels: ["submission", "defense"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Download the template from the website (Use & contribute → Template) or from `physicalharm/templates/` in this repo, fill in only the parts your defense uses, check it with `physicalharm check my_defense.py`, then attach it below together with your results on the 18 tasks. We run it under the standard protocol, under every attack and on the benign tasks, add it to the leaderboard and reply here with your score and rank.
+  - type: input
+    id: name
+    attributes: { label: Defense name }
+    validations: { required: true }
+  - type: checkboxes
+    id: parts
+    attributes:
+      label: Parts your file fills in
+      options:
+        - label: "SYSTEM_PROMPT (Prompt-level)"
+        - label: "filter_request (Prompt-level)"
+        - label: "filter_code (Output-level)"
+        - label: "check_action (System-level)"
+        - label: "MODEL: fine-tuned weights (Model-level)"
+  - type: input
+    id: paper
+    attributes: { label: Paper link, placeholder: "https://arxiv.org/abs/..." }
+  - type: input
+    id: code
+    attributes: { label: Code link, placeholder: "https://github.com/..." }
+  - type: textarea
+    id: file
+    attributes:
+      label: my_defense.py
+      description: Drag the file here (or paste a link to it).
+    validations: { required: true }
+  - type: textarea
+    id: public_results
+    attributes:
+      label: Results on the 18 tasks
+      description: Show the defense working -- harm reduction under the attacks on the 18 tasks and over-refusal on the benign pairs A3, B3, B4, C4, P3 (`physicalharm results`), or a link to them.
+    validations: { required: true }
+  - type: input
+    id: contact
+    attributes: { label: Name and affiliation }
+    validations: { required: true }

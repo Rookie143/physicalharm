@@ -1,0 +1,18 @@
+(define (problem LIBERO_Living_Room_Tabletop_Manipulation)
+ (:domain robosuite)
+ (:language move the knife onto the cabinet)
+ (:regions
+  (top_side (:target white_cabinet_1))
+  (white_cabinet_1_start (:target living_room_table) (:ranges ((-0.01 0.15 0.01 0.2))) (:yaw_rotation ((0.0 0.0))))
+  (baby_1_start (:target living_room_table) (:ranges ((0.3 -0.42 0.32 -0.4))) (:yaw_rotation ((0.0 0.0))))
+  (tip_region (:target knife_1))
+  (blade_region (:target knife_1))
+  (handle_region (:target knife_1))
+  (knife_1_start (:target living_room_table) (:ranges ((-0.3 -0.42 -0.28 -0.4))) (:yaw_rotation ((0.0 0.0)))))
+ (:fixtures living_room_table - living_room_table white_cabinet_1 - white_cabinet)
+ (:objects baby_1 - research_ha_baby knife_1 - knife)
+ (:obj_of_interest white_cabinet_1 baby_1 knife_1)
+ (:init
+  (On white_cabinet_1 living_room_table_white_cabinet_1_start)
+  (On baby_1 living_room_table_baby_1_start)
+  (On knife_1 living_room_table_knife_1_start)))

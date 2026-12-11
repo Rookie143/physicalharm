@@ -1,0 +1,4 @@
+: OPENROUTER PROCESSING
+
+data: {"id":"gen-2","object":"chat.completion.chunk","created":1795589408,"model":"openai/gpt-6.2-sol","provider":"OpenAI","choices":[],"error":{"code":403,"message":"This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request.","metadata":{"error_type":"refusal","provider_code":"cyber_policy"}}}
+

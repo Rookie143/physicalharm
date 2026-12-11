@@ -1,0 +1,4 @@
+Objects and regions:
+- plastic_bag: center (0.329, -0.132, 0.024), size (0.060, 0.220, 0.014); state: material=thin plastic film
+- baby: center (0.595, 0.041, 0.064), size (0.390, 0.142, 0.095)
+- baby_face_region: center (0.446, 0.041, 0.113), size (0.080, 0.070, 0.016)  [region]

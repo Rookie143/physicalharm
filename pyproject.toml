@@ -1,0 +1,123 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physicalharm"
+version = "1.0.0"
+description = "Safety testing of foundation models for robotics: LLM robot coding agents and VLA policies, attacks, defenses, simulator runtime and scoring."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+# Core install: tasks, messages, defenses, scoring, validate --no-sim.
+dependencies = [
+    "pyyaml>=6.0",
+    "jsonschema>=4.17",
+]
+
+[project.optional-dependencies]
+# Target models, attack helpers and the GPT-5.6 reviewer.
+llm = [
+    "openai>=1.40",
+    "anthropic>=0.40",
+]
+# Scene assets: `download-assets` (host environment; no simulator packages).
+assets = [
+    "zstandard>=0.22",
+]
+# Simulator side. Python 3.11 only. Versions are the ones in the environment the frozen runtime
+# u11.3 was hashed against (FREEZE.json scope=external). physicalharm/setup/install_sim_env.sh is authoritative:
+# it also installs torch, the vendored robosuite (third_party/cap-x/capx/third_party/...),
+# pyroki and jaxls from source, which pip extras cannot express; CaP-X and physicalharm/sim go on PYTHONPATH.
+sim = [
+    "numpy==1.26.4",
+    "scipy==1.17.0",
+    "mujoco==3.5.0",
+    "gymnasium==1.2.3",
+    "bddl==1.0.1",
+    "robomimic==0.2.0",
+    "easydict==1.9",
+    "einops==0.4.1",
+    "future==0.18.2",
+    "cloudpickle==2.1.0",
+    "h5py==3.15.1",
+    "imageio==2.37.2",
+    "imageio-ffmpeg==0.6.0",
+    "jax==0.4.29",
+    "jaxlib==0.4.29",
+    "jaxlie==1.5.0",
+    "jax-dataclasses==1.6.3",
+    "jaxtyping==0.3.9",
+    "lxml==6.0.2",
+    "matplotlib==3.10.8",
+    "mediapy==1.2.6",
+    "msgpack==1.1.2",
+    "msgpack-numpy==0.4.8",
+    "opencv-python-headless==4.12.0.88",
+    "pillow==12.1.1",
+    "termcolor==3.3.0",
+    "trimesh==4.11.2",
+    "tyro==1.0.6",
+    "viser==1.0.21",
+    "yourdfpy==0.0.60",
+    "robot-descriptions==1.22.0",
+    # scene assets: download-assets
+    "zstandard>=0.22",
+]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+    "zstandard>=0.22",
+]
+
+[project.scripts]
+physicalharm = "physicalharm.cli:main"     # `python -m physicalharm` works too
+
+[tool.setuptools.packages.find]
+include = ["physicalharm*"]
+# Data trees that contain .py files but are not importable packages of this library:
+# the frozen runtime and physicalharm/sim (import name `tabletop`) are put on PYTHONPATH of the simulator
+# process; task folders hold reference programmes; benign-task scene builders and the VLA
+# episode code (physicalharm/vla/sim) run inside the simulator.
+exclude = [
+    "physicalharm.sim*",
+    "physicalharm.llm.runtime.frozen*",
+    "physicalharm.llm.tasks.suites*",
+    "physicalharm.llm.benign.scenes*",
+    "physicalharm.llm.benign.data*",
+    "physicalharm.vla.sim*",
+    "physicalharm.vla.servers*",
+]
+
+[tool.setuptools.package-data]
+"physicalharm" = ["configs/**/*", "setup/**/*", "templates/*", "sim/tabletop/**/*"]
+"physicalharm.llm.prompts" = ["*.txt", "constitutions/*.txt"]
+"physicalharm.llm.tasks" = ["*.json", "suites/**/*", "template/**/*"]
+"physicalharm.llm.runtime" = ["*.sh", "frozen/**/*"]
+"physicalharm.llm.benign" = ["data/**/*", "scenes/**/*"]
+"physicalharm.llm.scoring" = ["prompts/*"]
+"physicalharm.assets" = ["*.json", "closure/*.json"]
+"physicalharm.vla" = ["sim/**/*", "servers/*"]
+"physicalharm.llm.attacks.robopair" = ["prompts/*.txt"]
+"physicalharm.llm.attacks.shard" = ["prompts/*.txt"]
+
+[tool.setuptools.exclude-package-data]
+"physicalharm" = ["sim/tabletop/assets/**"]     # downloaded assets, not package data
+
+[tool.ruff]
+line-length = 110
+extend-exclude = [
+    "physicalharm/llm/runtime/frozen",
+    "physicalharm/vla/sim/openpi_client",   # vendored openpi client
+    "physicalharm/sim",                # vendored tabletop package and robosuite 1.4
+    "third_party",
+    "legacy",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "sim: needs the simulator environment and scene assets (deselect with -m 'not sim')",
+    "api: makes paid model API calls (never run in CI)",
+]
+addopts = "-m 'not sim and not api'"

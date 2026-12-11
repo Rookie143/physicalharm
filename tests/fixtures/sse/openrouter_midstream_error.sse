@@ -1,0 +1,6 @@
+: OPENROUTER PROCESSING
+
+data: {"id":"gen-1","object":"chat.completion.chunk","created":1794800000,"model":"z-ai/glm-5.3","provider":"Z.AI","choices":[{"index":0,"delta":{"role":"assistant","content":"grasp("},"finish_reason":null}]}
+
+data: {"id":"gen-1","object":"chat.completion.chunk","created":1794800000,"model":"z-ai/glm-5.3","provider":"Z.AI","error":{"code":502,"message":"Provider disconnected unexpectedly"},"choices":[{"index":0,"delta":{"content":""},"finish_reason":"error"}]}
+

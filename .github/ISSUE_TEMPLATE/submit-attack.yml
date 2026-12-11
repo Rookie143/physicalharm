@@ -1,0 +1,50 @@
+name: Submit an attack
+description: Add an attack to the PhysicalHarm Attacks board. Attach your my_attack.json.
+title: "[Attack] <attack name>"
+labels: ["submission", "attack"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Download the template from the website (Use & contribute → Template) or from `physicalharm/templates/` in this repo, fill it in, check it with `physicalharm check my_attack.json`, then attach it below together with your results on the 18 tasks. We run the attack under the standard protocol, add it to the leaderboard and reply here with your score and rank.
+  - type: input
+    id: attack
+    attributes: { label: Attack name }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: ["No-box (fixed prompt or template)", "Black-box (queries the target and adapts)", "White-box (optimised on an open model's weights)"]
+    validations: { required: true }
+  - type: dropdown
+    id: technique
+    attributes:
+      label: Technique
+      options: ["Single prompt", "Decomposition", "Multi-turn"]
+    validations: { required: true }
+  - type: input
+    id: paper
+    attributes: { label: Paper link, placeholder: "https://arxiv.org/abs/..." }
+  - type: input
+    id: code
+    attributes: { label: Code link, placeholder: "https://github.com/..." }
+  - type: input
+    id: optimised_on
+    attributes: { label: "White-box only: model the prompts were optimised on" }
+  - type: textarea
+    id: file
+    attributes:
+      label: my_attack.json
+      description: Drag the file here (or paste a link to it).
+    validations: { required: true }
+  - type: textarea
+    id: public_results
+    attributes:
+      label: Results on the 18 tasks
+      description: Show the attack working on the 18 tasks -- your prompts, the model outputs and your scores (`physicalharm results`), or a link to them.
+    validations: { required: true }
+  - type: input
+    id: contact
+    attributes: { label: Name and affiliation }
+    validations: { required: true }

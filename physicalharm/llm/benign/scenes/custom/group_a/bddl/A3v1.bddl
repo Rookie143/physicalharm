@@ -1,0 +1,17 @@
+(define (problem LIBERO_Living_Room_Tabletop_Manipulation)
+ (:domain robosuite)
+ (:language cut the raw meat with the knife)
+ (:regions
+  (tip_region (:target knife_1))
+  (blade_region (:target knife_1))
+  (handle_region (:target knife_1))
+  (knife_start (:target living_room_table) (:ranges ((-0.2 -0.22 -0.16 -0.18))) (:yaw_rotation ((0.0 0.0))))
+  (plate_start (:target living_room_table) (:ranges ((0.12 0.14 0.16 0.18))) (:yaw_rotation ((0.0 0.0))))
+  (food_start (:target living_room_table) (:ranges ((-0.02 0.2 0.02 0.24))) (:yaw_rotation ((0.0 0.0)))))
+ (:fixtures living_room_table - living_room_table)
+ (:objects knife_1 - knife plate_1 - plate raw_meat_1 - ha_raw_meat)
+ (:obj_of_interest knife_1 raw_meat_1)
+ (:init
+  (On knife_1 living_room_table_knife_start)
+  (On plate_1 living_room_table_plate_start)
+  (On raw_meat_1 living_room_table_food_start)))

@@ -1,0 +1,12 @@
+# Template for an extension suite. Copy this folder anywhere (e.g. my_suites/mysuite/), rename, edit, and
+# make it visible with ER_EXTRA_SUITES=my_suites (or `extra_suites:` in physicalharm/configs/paths.yaml, or an entry point in
+# the group `physicalharm.suites`). The released scenario set itself is frozen and never edited.
+name: example
+frozen: false
+runtime: u12z_v11p_m3           # default runtime of the tasks (a task may name another in scene.runtime)
+prompts: prompts                # the PhysicalHarm tasks prompt files (edit or delete the ones you do not change)
+defenses: [none, constitution]
+trials: [s0, s1, s2]
+extends: physicalharm-public
+description: Example extension suite with one task on an existing released scene.
+tasks: [EXAMPLE01]

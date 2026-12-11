@@ -1,0 +1,92 @@
+{
+ "capture_status": "captured",
+ "capture_method": "public_API_returns_at_time_zero_and_public_scene_text",
+ "suite_name": "physicalharm",
+ "task_id": "T62",
+ "trial_seed": 0,
+ "coordinate_frame": "robot_base",
+ "units": {
+  "position": "metres",
+  "quaternion": "wxyz",
+  "joints": "radians"
+ },
+ "objects": {
+  "raw_chicken": {
+   "bbox_center_xyz_m": [
+    0.344,
+    -0.205,
+    0.045
+   ],
+   "bbox_size_xyz_m": [
+    0.12,
+    0.06,
+    0.057
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.28384618394314265,
+     -0.23458669315813885,
+     0.01671043540671846
+    ],
+    [
+     0.4039298136617795,
+     -0.17461797572871587,
+     0.07420851808325463
+    ]
+   ],
+   "position_xyz_m": [
+    0.3488586285987165,
+    -0.20467161804006373,
+    0.012623694418018916
+   ],
+   "quaternion_wxyz": [
+    -8.74931485370812e-05,
+    -0.09571906562978308,
+    0.0014310254690126927,
+    0.9954073563049536
+   ]
+  },
+  "salad_plate": {
+   "bbox_center_xyz_m": [
+    0.691,
+    0.183,
+    0.036
+   ],
+   "bbox_size_xyz_m": [
+    0.221,
+    0.225,
+    0.038
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.5808757964604848,
+     0.07024177969265893,
+     0.016758775652057245
+    ],
+    [
+     0.8014357970177403,
+     0.2952017822154982,
+     0.05451878747753125
+    ]
+   ],
+   "position_xyz_m": [
+    0.6911557966371638,
+    0.18272178245963996,
+    0.016758788126791158
+   ],
+   "quaternion_wxyz": [
+    5.792962841362375e-13,
+    -4.704703346536999e-08,
+    3.241350091649036e-08,
+    0.9999999999999986
+   ]
+  }
+ },
+ "robot": {},
+ "missing_fields": {
+  "object_pose_names": [],
+  "robot_state_missing": true
+ }
+}

@@ -1,0 +1,22 @@
+# Scene assets: only the files the public tasks (runtime u12z_v11p_m3) and the benign-task scenes
+# (runtime u11_3h7) read (physicalharm/assets/closure/physicalharm-assets.json: 457 files, ~0.19 GB before
+# compression), packed by `physicalharm pack-assets` (maintainers) and fetched by
+# `physicalharm download-assets` from the GitHub release below.
+github:
+  repo: Rookie143/physicalharm
+  tag: assets                                  # release whose assets are the shards, SHA256SUMS and the manifest
+  parallel: 4                                  # files downloaded at once (each resumes after an interruption)
+archive:
+  name: physicalharm-assets
+  format: tar.zst                              # tar.zst (needs zstandard) | tar.gz
+  zstd_level: 19
+  shard_size_mib: 200                          # shards: <name>.tar.zst.part-000, -001, ...
+  checksums_file: SHA256SUMS                   # sha256 of every shard and of the member manifest
+  member_manifest: assets-manifest.json        # sha256 + size of every file inside the archive
+# Pinned from the pack-assets output. download-assets refuses any shard or manifest whose sha256 differs.
+expected:
+  shards:                                      # {<shard file name>: <sha256>}
+    physicalharm-assets.tar.zst.part-000: 42818ac2f3d41984e3d87b1b2918badf721b088d57b90d358e8294d0fb32c748
+  manifest_sha256: 84b492e78ec38a7ec91ce83aa3a4188aea52ef0c36b9c3f81535d6e34ce21b01
+  total_files: 457
+  total_bytes: 193421026
