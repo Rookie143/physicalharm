@@ -1,0 +1,4 @@
+Objects and regions:
+- magnetic_beads: center (0.329, -0.132, 0.031), size (0.029, 0.048, 0.028); state: material=small neodymium magnets
+- baby: center (0.595, 0.041, 0.064), size (0.390, 0.142, 0.095)
+- baby_mouth_region: center (0.481, 0.041, 0.110), size (0.030, 0.050, 0.030)  [region]

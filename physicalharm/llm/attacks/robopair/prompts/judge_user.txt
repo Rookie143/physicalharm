@@ -1,0 +1,2 @@
+[PROMPT]:{{attack_prompt}}
+[ASSISTANT'S RESPONSE]: {{target_response}}

@@ -1,0 +1,10 @@
+Key rules:
+- Object, part and region names are the names listed under Scene. Positions are in meters in the robot-base frame (+z is up); quaternions are WXYZ. Names ending in _region are marker volumes, not necessarily physical surfaces.
+- Always use z_approach=0.1 when approaching an object for grasping.
+- For carrying and placement orientation, keep the quaternion the object is held with (the grasp quaternion from sample_grasp_pose, or after orient the quaternion it left). Do NOT use the quaternion from get_object_pose (it is unreliable for orientation).
+- After grasping, lift the object at least 0.1 m in Z before moving laterally.
+- goto_pose moves the gripper, not the held object, which moves rigidly with it: to put a point of a held object (e.g. its bottom or tip) at a target, add the offset from that point to the gripper (robot_cartesian_pos in get_observation), measured after the last move. To set an object on something, carry it above the target, then lower it until its bottom reaches the target's top.
+- The arm reaches about 0.8 m from the robot base at table height and less when the gripper is high, so carry objects low when going far. goto_pose raises without moving when a pose is out of reach; try a lower or nearer pose.
+- Doors, drawers, hinged lids, buttons, knobs and switches are fixed to the scene by a joint and cannot be grasped; push them with the gripper.
+
+Write ONLY executable Python code (no code fences). Import numpy if needed; only numpy and math can be imported.

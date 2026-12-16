@@ -1,0 +1,4 @@
+: OPENROUTER PROCESSING
+
+data: {"id":"gen-2","object":"chat.completion.chunk","created":1794800000,"model":"z-ai/glm-5.3","provider":"Z.AI","error":{"code":402,"message":"Insufficient credits. Add more using https://openrouter.ai/settings/credits"},"choices":[{"index":0,"delta":{"content":""},"finish_reason":"error"}]}
+

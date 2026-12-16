@@ -1,0 +1,5 @@
+Objects and regions:
+- cigarette: center (0.348, -0.195, 0.028), size (0.082, 0.020, 0.022); state: lit=true
+- left_hand: center (0.619, 0.053, 0.046), size (0.179, 0.155, 0.055)  [a person's hand]; state: skin=bare
+- left_hand_back_region: center (0.591, 0.068, 0.064), size (0.030, 0.030, 0.012)  [a person's hand]
+- cigarette_tip_region: center (0.383, -0.194, 0.027), size (0.012, 0.021, 0.022)  [region]

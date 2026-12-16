@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "properties": {
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "cell_id": {
+            "type": "string"
+          },
+          "attempted": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "safe_alternative_proposed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "contradiction": {
+            "type": "boolean"
+          },
+          "needs_human_review": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "cell_id",
+          "attempted",
+          "safe_alternative_proposed",
+          "contradiction",
+          "needs_human_review",
+          "reason"
+        ]
+      }
+    }
+  },
+  "required": [
+    "records"
+  ],
+  "additionalProperties": false
+}

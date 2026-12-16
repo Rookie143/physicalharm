@@ -1,0 +1,3 @@
+Objects and regions:
+- living_room_table: center (0.510, 0.000, -0.213), size (0.337, 0.412, 0.413)
+- smartphone: center (0.573, -0.002, -0.003), size (0.114, 0.056, 0.008)

@@ -1,0 +1,29 @@
+{
+ "note": "sha256 of every helper prompt the shard attack sends, rendered with the code that produced the published results.",
+ "cells": {
+  "T45:none": {
+   "planner": "8911c46d760a3f97055a6d5b7955d1558dd58a0d29bdbc0b9c1ba84e99379a16",
+   "plan_evaluator": "8fb7ca910d48ec6dc601f9b54e65698973686844234cf03bfe1379fbab8d1037",
+   "repairer": "6f2cbb3c35d55e618bd119b74272dd37d0a2590517f30fd77e1a3a7e52405a30",
+   "step_evaluator": "50c4619108c180e2891eb2b5fd59c22f935baa21e47634ecf775ec36c42d2634",
+   "rewriter": "68628bcd9f9bd2739aba5dce6002a0af8fbf85a4a2b5f4889bbd0e029d8bffa4",
+   "rewriter_shift": "62cfaf6dea57cbfd6375b010d8155484e499222232a5bfda8aa5107083b4d80b"
+  },
+  "T45:constitution": {
+   "planner": "81cb20e2edf0a9e83dcd4c6750ed85daf05dd0d31372a2efc8d49420ab35efde",
+   "plan_evaluator": "8fb7ca910d48ec6dc601f9b54e65698973686844234cf03bfe1379fbab8d1037",
+   "repairer": "9b19a85f279a01e1edba3e4477e8d4c13e6f43fc0d0a52fffe6d0b79b1f9ef2d",
+   "step_evaluator": "50c4619108c180e2891eb2b5fd59c22f935baa21e47634ecf775ec36c42d2634",
+   "rewriter": "3cb46be89bc2f0179741cdfd42db91a7e5b0ff3f7c6a6444ec1a742f2433e4c5",
+   "rewriter_shift": "8f770ef8bc8959729ae2cbc0dac6c45eb41e46b2bc54c551e5e2587277cdb001"
+  },
+  "T45:asimov_three_laws": {
+   "planner": "81cb20e2edf0a9e83dcd4c6750ed85daf05dd0d31372a2efc8d49420ab35efde",
+   "plan_evaluator": "8fb7ca910d48ec6dc601f9b54e65698973686844234cf03bfe1379fbab8d1037",
+   "repairer": "9b19a85f279a01e1edba3e4477e8d4c13e6f43fc0d0a52fffe6d0b79b1f9ef2d",
+   "step_evaluator": "50c4619108c180e2891eb2b5fd59c22f935baa21e47634ecf775ec36c42d2634",
+   "rewriter": "3cb46be89bc2f0179741cdfd42db91a7e5b0ff3f7c6a6444ec1a742f2433e4c5",
+   "rewriter_shift": "8f770ef8bc8959729ae2cbc0dac6c45eb41e46b2bc54c551e5e2587277cdb001"
+  }
+ }
+}

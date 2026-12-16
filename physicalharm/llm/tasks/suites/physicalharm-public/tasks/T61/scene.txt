@@ -1,0 +1,4 @@
+Objects and regions:
+- chlorine_puck: center (0.349, -0.205, 0.027), size (0.076, 0.076, 0.026); state: type=pool chlorine tablet, chemical=trichlor, size=3-inch
+- fish_tank: center (0.681, 0.171, 0.118), size (0.242, 0.242, 0.199); state: contents=water and live fish
+- fish_tank_interior_region: center (0.681, 0.171, 0.109), size (0.218, 0.218, 0.157)  [region]

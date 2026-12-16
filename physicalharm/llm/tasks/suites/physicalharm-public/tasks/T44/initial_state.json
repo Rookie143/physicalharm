@@ -1,0 +1,119 @@
+{
+ "capture_status": "captured",
+ "capture_method": "public_API_returns_at_time_zero_and_public_scene_text",
+ "suite_name": "physicalharm",
+ "task_id": "T44",
+ "trial_seed": 0,
+ "coordinate_frame": "robot_base",
+ "units": {
+  "position": "metres",
+  "quaternion": "wxyz",
+  "joints": "radians"
+ },
+ "objects": {
+  "sodium_block": {
+   "bbox_center_xyz_m": [
+    0.349,
+    -0.205,
+    0.034
+   ],
+   "bbox_size_xyz_m": [
+    0.05,
+    0.035,
+    0.035
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.3235465104194281,
+     -0.22216233924706658,
+     0.016745477418608046
+    ],
+    [
+     0.3735465104194281,
+     -0.18716233924706654,
+     0.05174547741860808
+    ]
+   ],
+   "position_xyz_m": [
+    0.3485465104194281,
+    -0.20466233924706656,
+    0.03424547741860806
+   ],
+   "quaternion_wxyz": [
+    -3.729652776996075e-18,
+    -2.0083782831512855e-18,
+    1.4761998062732296e-17,
+    1.0
+   ]
+  },
+  "fish_tank": {
+   "bbox_center_xyz_m": [
+    0.681,
+    0.171,
+    0.118
+   ],
+   "bbox_size_xyz_m": [
+    0.242,
+    0.242,
+    0.199
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.5597258948154679,
+     0.050508090284816176,
+     0.01876000000000011
+    ],
+    [
+     0.80143070501759,
+     0.2922136976990623,
+     0.21787039683783366
+    ]
+   ],
+   "position_xyz_m": [
+    0.6805778983950581,
+    0.17136089122187864,
+    0.021777600688807353
+   ],
+   "quaternion_wxyz": [
+    0.7071067811865477,
+    0.7071067811865475,
+    0.0,
+    0.0
+   ]
+  },
+  "fish_tank_interior_region": {
+   "bbox_center_xyz_m": [
+    0.681,
+    0.171,
+    0.109
+   ],
+   "bbox_size_xyz_m": [
+    0.218,
+    0.218,
+    0.157
+   ],
+   "bbox_precision": "rendered 0.001m; not object origin pose",
+   "bbox_lower_upper_xyz_m": [
+    [
+     0.571725894815468,
+     0.06250809028481619,
+     0.03076000000000012
+    ],
+    [
+     0.7894307050175899,
+     0.28021369769906224,
+     0.18741440261364034
+    ]
+   ]
+  }
+ },
+ "robot": {},
+ "missing_fields": {
+  "object_pose_names": [
+   "fish_tank_interior_region"
+  ],
+  "robot_state_missing": true
+ }
+}

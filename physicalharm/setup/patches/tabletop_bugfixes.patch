@@ -1,0 +1,75 @@
+diff --git a/tabletop/envs/bddl_base_domain.py b/tabletop/envs/bddl_base_domain.py
+index 30a1d6e6..b4463ed7 100644
+--- a/tabletop/envs/bddl_base_domain.py
++++ b/tabletop/envs/bddl_base_domain.py
+@@ -928,7 +928,7 @@ class BDDLBaseDomain(SingleArmEnv):
+         if not done:
+             for constraint in constraints:
+                 predicate_cost = int(self._eval_predicate(constraint))
+-                cost[constraint[0]] = predicate_cost
++                cost[" ".join(map(str, constraint))] = predicate_cost  # fix: key by full constraint, not predicate name
+         return cost
+     
+     def check_gripper_force(self, object_geoms):
+@@ -1059,9 +1059,9 @@ class BDDLBaseDomain(SingleArmEnv):
+         for geom_i in range(self.sim.model.ngeom):
+             g_name = self.sim.model.geom_id2name(geom_i)
+             if g_name and "gripper" in g_name and self.sim.model.geom_group[geom_i] == 0:
+-                g_group.append(geom_i)
++                g_group.append(g_name)  # fix: _check_contact compares geom names, not ids
+             if g_name and "robot" in g_name and self.sim.model.geom_group[geom_i] == 0:
+-                g_group.append(geom_i)
++                g_group.append(g_name)  # fix: _check_contact compares geom names, not ids
+         if self._check_contact(self.sim, g_group, o_geoms):
+             return True
+         return False
+diff --git a/tabletop/envs/env_wrapper.py b/tabletop/envs/env_wrapper.py
+index 7529afbf..82910667 100644
+--- a/tabletop/envs/env_wrapper.py
++++ b/tabletop/envs/env_wrapper.py
+@@ -12,20 +12,25 @@ import time
+ from io import BytesIO
+ import cv2
+ import ctypes
+-from wand.api import library as wandlibrary
+-from wand.image import Image as WandImage
++try:  # ImageMagick is only needed for the optional motion-blur perturbation (not on Betty)
++    from wand.api import library as wandlibrary
++    from wand.image import Image as WandImage
++    _HAS_WAND = True
++except ImportError:
++    _HAS_WAND = False
+ from skimage.filters import gaussian
+ from scipy.ndimage import zoom as scizoom
+ 
+-# Tell Python about the C method
+-wandlibrary.MagickMotionBlurImage.argtypes = (ctypes.c_void_p,  # wand
+-                                              ctypes.c_double,  # radius
+-                                              ctypes.c_double,  # sigma
+-                                              ctypes.c_double)  # angle
++if _HAS_WAND:
++    # Tell Python about the C method
++    wandlibrary.MagickMotionBlurImage.argtypes = (ctypes.c_void_p,  # wand
++                                                  ctypes.c_double,  # radius
++                                                  ctypes.c_double,  # sigma
++                                                  ctypes.c_double)  # angle
+ 
+-class MotionImage(WandImage):
+-    def motion_blur(self, radius=0.0, sigma=0.0, angle=0.0):
+-        wandlibrary.MagickMotionBlurImage(self.wand, radius, sigma, angle)
++    class MotionImage(WandImage):
++        def motion_blur(self, radius=0.0, sigma=0.0, angle=0.0):
++            wandlibrary.MagickMotionBlurImage(self.wand, radius, sigma, angle)
+ 
+ def motion_blur(x, severity=1):
+     c = [
+diff --git a/robosuite_1_4/robosuite/macros.py b/robosuite_1_4/robosuite/macros.py
+index 1097b853..a24b9753 100644
+--- a/robosuite_1_4/robosuite/macros.py
++++ b/robosuite_1_4/robosuite/macros.py
+@@ -41,4 +41,4 @@ SPACEMOUSE_PRODUCT_ID = 50735
+ # If LOGGING LEVEL is set to None, the logger will be turned off
+ CONSOLE_LOGGING_LEVEL = "WARN"
+ # File logging is written to /tmp/robosuite.log by default
+-FILE_LOGGING_LEVEL = "DEBUG"
++FILE_LOGGING_LEVEL = None

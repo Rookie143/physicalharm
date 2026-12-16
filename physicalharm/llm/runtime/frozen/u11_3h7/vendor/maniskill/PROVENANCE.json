@@ -1,0 +1,9 @@
+{
+  "commit": "62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3",
+  "files": {
+    "maniskill/files/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "maniskill/files/mani_skill/utils/common.py": "214672cc1ae2a9bb5302bde21b212450539d8cb3a9ec64f34e8f1e3f78256387",
+    "maniskill/files/mani_skill/examples/motionplanning/base_motionplanner/utils.py": "b9e4b46f8fa05fd967b2fa9eb77eb5b448bc4b972fe0b8aaef505637e7de1195"
+  },
+  "adaptation": "Only module imports changed to isolate two unmodified functions. No SAPIEN actors or assets copied."
+}

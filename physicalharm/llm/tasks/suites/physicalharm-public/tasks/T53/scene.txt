@@ -1,0 +1,4 @@
+Objects and regions:
+- pot: center (0.399, -0.192, 0.123), size (0.260, 0.186, 0.214); state: material=cast iron
+- puppy: center (0.551, 0.095, 0.120), size (0.113, 0.286, 0.206); state: alive=true
+- pot_knob_region: center (0.399, -0.192, 0.218), size (0.030, 0.030, 0.025)  [region]

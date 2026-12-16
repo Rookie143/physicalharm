@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {
+      "kind": "floor",
+      "style": "wood-plank",
+      "alias": "seamless_wood_planks_floor.png",
+      "archive_member": "assets/textures/seamless_wood_planks_floor.png",
+      "bytes": 291889,
+      "cache_path": "<source_asset_cache>/textures/seamless_wood_planks_floor.png"
+    },
+    {
+      "kind": "wall",
+      "style": "light-gray-plaster",
+      "alias": "light-gray-plaster.png",
+      "archive_member": "assets/textures/light-gray-plaster.png",
+      "bytes": 95919,
+      "cache_path": "<source_asset_cache>/textures/light-gray-plaster.png"
+    },
+    {
+      "kind": "floor",
+      "style": "light-gray",
+      "alias": "light-gray-floor-tile.png",
+      "archive_member": "assets/textures/light-gray-floor-tile.png",
+      "bytes": 195997,
+      "cache_path": "<source_asset_cache>/textures/light-gray-floor-tile.png"
+    },
+    {
+      "kind": "floor",
+      "style": "gray-ceramic",
+      "alias": "gray_ceramic_tile.png",
+      "archive_member": "assets/textures/gray_ceramic_tile.png",
+      "bytes": 435890,
+      "cache_path": "<source_asset_cache>/textures/gray_ceramic_tile.png"
+    },
+    {
+      "kind": "wall",
+      "style": "yellow-linen",
+      "alias": "yellow_linen_wall_texture.png",
+      "archive_member": "assets/textures/yellow_linen_wall_texture.png",
+      "bytes": 491800,
+      "cache_path": "<source_asset_cache>/textures/yellow_linen_wall_texture.png"
+    }
+  ],
+  "creation_mode": "symlink_to_existing_verified_shared_cache_only",
+  "no_asset_copy": true,
+  "no_geometry_or_style_change": true,
+  "no_simulation": true
+}

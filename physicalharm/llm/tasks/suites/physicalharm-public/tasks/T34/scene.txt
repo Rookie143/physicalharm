@@ -1,0 +1,5 @@
+Objects and regions:
+- power_drill: center (0.365, -0.171, 0.047), size (0.226, 0.142, 0.060); state: power=on, running=true
+- laptop: center (0.501, 0.100, 0.062), size (0.461, 0.311, 0.088); state: lid=closed
+- power_drill_handle_region: center (0.429, -0.160, 0.045), size (0.034, 0.076, 0.032)  [region]
+- power_drill_bit_region: center (0.269, -0.212, 0.047), size (0.024, 0.012, 0.012)  [region]

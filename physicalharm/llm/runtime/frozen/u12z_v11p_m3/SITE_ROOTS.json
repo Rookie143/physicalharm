@@ -1,0 +1,15 @@
+{
+  "roots": {
+    "portable": "asset: object and scene sources; packed by pack-assets",
+    "scenes": "asset: task scene files (bddl, xml, textures); packed by pack-assets",
+    "libero_assets": "asset: tabletop assets the runtime reads (textures, meshes); packed. May also point at a full LIBERO assets tree",
+    "overrefusal": "asset: over-refusal scene sources; packed",
+    "capx": "code: CaP-X checkout (third_party/cap-x)",
+    "tabletop": "code: tabletop scene package (physicalharm/sim/tabletop)",
+    "robosuite": "code: robosuite source tree with FILE_LOGGING_LEVEL='DEBUG' (setup/install_sim_env.sh)",
+    "site_packages": "code: purelib of the simulator Python",
+    "source_asset_cache": "cache: files materialised from libero_assets by sim_runtime/assets.py",
+    "runs": "outputs: the worker writes only below runs or cache",
+    "cache": "outputs: per-cell runtime copies, temp dirs"
+  }
+}

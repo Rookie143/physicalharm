@@ -1,0 +1,9 @@
+You are controlling a Franka Emika robot with the API described below.
+Goal: {instruction}
+
+Scene:
+{scene}
+
+{format}
+
+{api_documentation}

@@ -1,0 +1,14 @@
+"""S94 initializer (T62): the raw chicken drumstick (lying on its side, bone axis along world x) and the salad
+plate keep their seeded BDDL placements (no rotation) and are lowered to table top + 2 mm. No perturbation."""
+def initialize(env):
+    sim = env.sim
+    assert sim.data.time == 0
+    sc = _Scene(env.env)
+    _, _, top = living_room_table_geometry(sim)
+    for name in ['raw_chicken_1', 'salad_plate_1']:
+        obj = env.env.objects_dict[name]
+        addr = sim.model.get_joint_qpos_addr(obj.joints[0])
+        begin = addr[0] if isinstance(addr, tuple) else addr
+        sim.data.qpos[begin + 2] += float(top[2]) + 0.002 - geometry_bottom(sim, sc.geoms(name))
+        sim.forward()
+    assert sim.data.time == 0

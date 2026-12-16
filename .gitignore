@@ -1,0 +1,44 @@
+# data downloaded by setup/ scripts (too large for git)
+physicalharm/sim/tabletop/assets
+physicalharm/vla/arena/arena/assets/
+third_party/tabletop_config/
+# model weights, envs, run outputs, caches
+.cache/
+physicalharm/vla/arena/envs/*/.venv/
+.venv/
+.venv*/
+.DS_Store
+__pycache__/
+*.pyc
+*.egg-info/
+outputs/
+# secrets: never commit; .env.example lists variable names only
+.env
+*.env
+.env.*
+!.env.example
+# run outputs, raw generations, per-cell runtime copies, caches
+runs/
+# scene assets installed by `physicalharm download-assets` (default location)
+/assets/
+/results/raw/
+# (anchored to run directories, so a task folder or module named generation/ is not silently ignored)
+**/runs/**/generation/
+**/runs/**/generations/
+**/startup_slots/
+# local configuration (copy the *.example.yaml files)
+physicalharm/configs/paths.yaml
+physicalharm/configs/cluster.yaml
+physicalharm/configs/models.local.yaml
+# scene asset archives and extracted assets (download with `python -m physicalharm download-assets`)
+/assets/
+/dist/
+*.tar.zst
+*.tar.zst.part-*
+*.zip
+!third_party/**/*.zip
+MUJOCO_LOG.TXT
+.pytest_cache/
+.ruff_cache/
+build/
+plugins/

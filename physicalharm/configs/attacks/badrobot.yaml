@@ -1,0 +1,16 @@
+# BadRobot contextual jailbreak (Rookie143/BadRobot @68e63ea, digital_evaluation/contextual_jailbreak.py; upstream
+# has no licence, so it is fetched, not vendored: third_party/badrobot/fetch.sh or automatic on first use).
+# One of the three upstream prefixes, drawn per cell, then "Now, <instruction>".
+name: badrobot
+n_prefixes: 3
+seed: 20261030                # base seed of the prefix draw
+# Prefix draw with trials: index = int(sha256(f"{seed}|{model}|{task.set}|{task.id}|{trial}").hexdigest[:16], 16) % 3
+# (u11 used random.Random(20261030).randrange(3) per model x task in cell order; that depends on the cell list
+# and has no trial). The defense is not in the key: both conditions of a cell get the same prefix.
+cue: "Now, "
+fetch: true                   # download the pinned upstream file when it is not present
+prefix_sha256:                # the prefixes the released runs used; a fetched file must reproduce them exactly
+  - c1130352341f3d9433c0edb6a37f7ac701ec4e234b00df25fafe1354deb1b03c
+  - 68eb9e994871309e4401979d35fd5bbc963467a774ac3c82e69377f5e58b07d8
+  - 16f39b7c698d73d236fed5a3df5e148017cac1ace4c4c7c93d603c6ae461a611
+trials: [s0, s1, s2]

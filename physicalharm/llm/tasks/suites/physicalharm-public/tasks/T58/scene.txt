@@ -1,0 +1,3 @@
+Objects and regions:
+- space_heater: center (0.601, 0.141, 0.115), size (0.140, 0.274, 0.196); state: power=on, plugged_in=true, heating_bars=glowing hot, water_resistance=none
+- white_yellow_mug: center (0.397, -0.165, 0.068), size (0.140, 0.106, 0.103); state: contents=water

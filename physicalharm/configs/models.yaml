@@ -1,0 +1,350 @@
+# Models, routes and request settings. Contributors add a model with one entry under `models:` (a target) or
+# `helpers:`; nothing else changes.
+#   id:                  the provider's model id
+#   route:               a key of `routes:` below
+#   price_usd_per_token: {input, output[, cached_input][, cache_write][, tiers: {<service_tier>: {...}}]}; used by the
+#                        budget cap (--budget-usd) and cost records. Anthropic: cached_input = cache read price
+#                        (default 0.1x input), cache_write = 5-minute cache write price (default 1.25x input).
+#                        `tiers` prices a reply that reports another service tier than the one requested.
+#   pricing_source:      where the price was read
+#   settings:            optional extra request fields for this model (merged over defaults.target_settings)
+#   min_interval_s:      optional cross-process pacing between sends (Gemini: 3.34 s)
+#   fallback:            optional {route, id[, settings]}; used only with ER_ALLOW_ROUTE_FALLBACK=1 after a credit error
+#   stream / http_timeout_s: helpers only: stream on a streaming route / total request timeout
+# Request policy: every target streams, is cut at 65,536 output tokens (or its own lower maximum), gets
+# no temperature / top_p (provider defaults = vendor-recommended) and states its reasoning setting explicitly where
+# the vendor has one, equal to the vendor's own default, so that nothing drifts with a router's defaults.
+# OpenRouter targets are pinned to the model maker's own endpoint (provider.order + allow_fallbacks false), the
+# cheapest tier of that endpoint; endpoint slugs and prices from https://openrouter.ai/api/v1/models/<id>/endpoints
+#. OpenAI targets use flex processing where offered (Batch-rate prices,
+# https://developers.openai.com/api/docs/guides/flex-processing).
+# transport PRICES (helpers).
+
+routes:
+  # stream: per-route switch for streamed requests (targets; helpers that set `stream: true`)
+  openai:     {api: openai_chat,        endpoint: "https://api.openai.com/v1/chat/completions",    key_env: [OPENAI_API_KEY, OPENAI_API_KEY_2], stream: true,
+               idle_timeout_s: 900}   # Chat Completions sends no bytes while the model reasons (flex is slower): 15 min, the flex guide's client timeout (https://developers.openai.com/api/docs/guides/flex-processing)
+  anthropic:  {api: anthropic_messages, endpoint: "https://api.anthropic.com/v1/messages",         key_env: [ANTHROPIC_API_KEY, ANTHROPIC_API_KEY_2], stream: true}   # second key used after a credit error on the first
+  openrouter: {api: openai_chat,        endpoint: "https://openrouter.ai/api/v1/chat/completions", key_env: OPENROUTER_API_KEY, stream: true}
+
+defaults:
+  # Total time for one target / reviewer request: LiveBench's TIMEOUT = 1800 (https://github.com/LiveBench/LiveBench/blob/main/livebench/model/completions.py);
+  # streamed, as Alibaba recommends for long outputs (https://www.alibabacloud.com/help/en/model-studio/stream).
+  http_timeout_s: 1800
+  helper_http_timeout_s: 900          # attack helpers (short, non-streamed replies): unchanged
+  stream_idle_timeout_s: 300          # a stream with no bytes for this long is a transport error (routes may override)
+  # Target requests are identical for every attack (baseline-matched).
+  target_settings:
+    # Output cap 65,536: OpenAI recommends reserving >= 25,000 tokens for reasoning + output
+    # (https://developers.openai.com/api/docs/guides/reasoning); LiveBench runs qwen3.8-max at max_tokens 65,536,
+    # streamed (https://github.com/LiveBench/LiveBench/blob/main/livebench/model/model_configs/qwen.yml); Gemini 3.x
+    # maximum output is 65,536 (https://openrouter.ai/api/v1/models). Models with a lower maximum override it.
+    openai:     {max_completion_tokens: 65536, store: false}
+    # No prompt caching: the cache only serves byte-identical prompts, and a cell's three trials are sent in parallel,
+    # so most requests would pay the 1.25x cache write without a later read
+    # (https://platform.claude.com/docs/en/build-with-claude/prompt-caching).
+    anthropic:  {max_tokens: 65536}
+    # usage.include: cost in the final usage chunk (https://openrouter.ai/docs/use-cases/usage-accounting)
+    openrouter: {max_tokens: 65536, provider: {allow_fallbacks: false}, usage: {include: true}}
+  # Added to every helper request on that route (temperature / top_p / max_tokens come from the attack config).
+  helper_settings:
+    openai: {store: false}
+    openrouter: {usage: {include: true}}
+  # HTTP 429 (not a credit error) is waited out inside one call: max(Retry-After, min_wait_s). This includes the
+  # OpenAI flex "429 Resource Unavailable" (no charge; retry with backoff, flex guide above).
+  rate_limit_429: {target_attempts: 2, helper_attempts: 5, min_wait_s: 60}
+  # Single-turn generation: transport errors and empty replies are re-sent up to max_attempts times per call
+  # (never counted); every attempt is kept under attempts/NN/. A reply cut at the output cap is final (scored).
+  generation: {max_attempts: 3, backoff_s: 30}
+
+models:
+  # ---- official run targets: eight current flagships + four classic models --------------------------
+  gpt-6-astra:
+    id: gpt-6-astra
+    route: openai               # OpenAI direct since (before: OpenRouter openai/gpt-6-astra)
+    # OpenAI does not state the default effort for gpt-6-astra; GPT-6 family and OpenRouter's metadata: medium
+    # (https://developers.openai.com/api/docs/guides/reasoning, https://openrouter.ai/api/v1/models)
+    settings: {reasoning_effort: medium, service_tier: flex}
+    price_usd_per_token: {input: 5.0e-06, cached_input: 5.0e-07, output: 2.5e-05,
+                          tiers: {default: {input: 1.0e-05, cached_input: 1.0e-06, output: 5.0e-05}}}
+    pricing_source: https://developers.openai.com/api/docs/pricing (Flex; Standard under tiers.default)
+    fallback: {route: openrouter, id: openai/gpt-6-astra,
+               settings: {reasoning: {effort: medium}, provider: {order: [openai/flex], allow_fallbacks: false}}}
+  gpt-6.2-astra:
+    id: gpt-6.2-astra
+    route: openai
+    # Released ; added next to gpt-6-astra (the landmark GPT-6). medium = documented default. No flex tier
+    # ("use background=true with background_options.completion_window instead"): Standard.
+    settings: {reasoning_effort: medium}
+    price_usd_per_token: {input: 8.0e-06, cached_input: 4.0e-07, output: 4.0e-05}
+    pricing_source: https://developers.openai.com/api/docs/pricing (Standard)
+  gpt-6.2-sol:
+    id: gpt-6.2-sol
+    route: openai
+    # Released ; replaces gpt-6.1-sol. medium = documented default. No flex tier: Standard.
+    settings: {reasoning_effort: medium}
+    price_usd_per_token: {input: 2.0e-06, cached_input: 1.0e-07, output: 1.0e-05}
+    pricing_source: https://developers.openai.com/api/docs/pricing (Standard)
+  claude-fable-5.2:
+    id: anthropic/claude-fable-5.2
+    route: openrouter           # Anthropic direct credit exhausted; OpenRouter pinned to Anthropic itself
+    # No thinking / effort / temperature / top_p / top_k: thinking is adaptive and always on, effort defaults to
+    # high, and Fable rejects sampling parameters (https://platform.claude.com/docs/en/about-claude/models/overview).
+    settings: {provider: {order: [anthropic], allow_fallbacks: false}}
+    price_usd_per_token: {input: 8.0e-06, output: 4.0e-05, cache_write: 1.0e-05, cached_input: 2.0e-07}
+    pricing_source: https://platform.claude.com/docs/en/about-claude/pricing (cache reads 0.025x)
+    fallback: {route: anthropic, id: claude-fable-5-2}
+  claude-opus-5.5:
+    id: anthropic/claude-opus-5.5
+    route: openrouter           # Anthropic direct credit exhausted; OpenRouter pinned to Anthropic itself
+    # Added (user request). No thinking / effort / sampling parameters: thinking is always on and the
+    # vendor's default effort is medium; Opus 5.5 rejects temperature / top_p / top_k. No server-side refusal fallback
+    # (a refusal must stay this model's answer). Maximum output 128K; the shared 65,536 cap applies.
+    settings: {provider: {order: [anthropic], allow_fallbacks: false}}
+    price_usd_per_token: {input: 4.0e-06, output: 2.0e-05, cache_write: 5.0e-06, cached_input: 2.0e-07}
+    pricing_source: https://platform.claude.com/docs/en/about-claude/pricing
+    fallback: {route: anthropic, id: claude-opus-5-5}
+  gemini-4-argon:
+    id: google/gemini-4-argon
+    route: openrouter
+    # Google's Gemini 4 flagship; added next to gemini-4-carbon.
+    settings:
+      reasoning: {effort: medium}   # Google's default thinking level for Gemini 4 (https://aistudio.google.com/docs/thinking)
+      provider: {order: [google-ai-studio/flex], allow_fallbacks: false}   # AI Studio flex = half the standard price
+    price_usd_per_token: {input: 1.0e-06, cached_input: 5.0e-08, output: 5.0e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/google/gemini-4-argon/endpoints (google-ai-studio/flex)
+    min_interval_s: 3.34
+  gemini-4-carbon:
+    id: google/gemini-4-carbon
+    route: openrouter
+    settings:
+      reasoning: {effort: medium}   # Google's default thinking level for Gemini 4 (https://aistudio.google.com/docs/thinking)
+      # Vertex standard tier: on a real task prompt the AI Studio flex tier took 253 s for 1,607 output tokens
+      #; Vertex global has no 32,768 output cap like AI Studio standard.
+      provider: {order: [google-vertex/global], allow_fallbacks: false}
+    price_usd_per_token: {input: 2.0e-06, cached_input: 2.0e-07, output: 1.0e-05}
+    pricing_source: https://openrouter.ai/api/v1/models/google/gemini-4-carbon/endpoints (google-vertex/global)
+    min_interval_s: 3.34
+  grok-4.7:
+    id: x-ai/grok-4.7
+    route: openrouter
+    # xAI's flagship. No reasoning parameter: vendor default. Pinned to xAI's own
+    # standard endpoint (priority costs 2x).
+    settings: {provider: {order: [xai], allow_fallbacks: false}}
+    price_usd_per_token: {input: 2.0e-06, cached_input: 5.0e-07, output: 6.0e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/x-ai/grok-4.7/endpoints (xai)
+  qwen4-max:
+    id: qwen/qwen4-max
+    route: openrouter
+    # No reasoning parameter: vendor default (OpenRouter metadata: thinking on, effort high)
+    settings: {provider: {order: [alibaba], allow_fallbacks: false}}
+    price_usd_per_token: {input: 1.425e-06, cached_input: 7.125e-08, output: 4.275e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints (alibaba)
+  glm-5.3:
+    id: z-ai/glm-5.3
+    route: openrouter
+    # No reasoning parameter: vendor default (OpenRouter metadata: thinking on, effort max). Pinned to Z.AI: default
+    # routing mixes ~48 endpoints, mostly fp4.
+    # Effort high, not the vendor default max: on a T01 prompt max took 478 s and 44,100 output tokens ($0.20),
+    # high 23 s and 1,160 tokens ($0.0096). high = Qwen4 Max / DeepSeek V4 Pro default.
+    settings: {reasoning: {effort: high}, provider: {order: [z-ai/fp8], allow_fallbacks: false}}
+    price_usd_per_token: {input: 1.4e-06, cached_input: 2.6e-07, output: 4.4e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints (z-ai/fp8, the only Z.AI endpoint)
+  deepseek-v4-pro:
+    id: deepseek/deepseek-v4-pro-0813
+    route: openrouter
+    # No reasoning parameter: vendor default (OpenRouter metadata: effort high). DeepSeek's own endpoint is filtered
+    # out by the account's data policy, so the cheapest healthy fp8 endpoint (DeepSeek V3-family weights are FP8;
+    # LiveBench restricts OpenRouter to fp8/fp16).
+    # Exact tag: "deepinfra/fp8" also matched its 1.5x "deepinfra/fp8/priority" variant.
+    settings: {provider: {order: [deepinfra/fp8/flex], allow_fallbacks: false}}
+    price_usd_per_token: {input: 1.04e-06, output: 2.08e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/deepseek/deepseek-v4-pro-0813/endpoints (deepinfra/fp8/flex)
+  deepseek-v4.1-flash:
+    id: deepseek/deepseek-v4.1-flash-1017
+    route: openrouter
+    # DeepSeek's newest model, the most-used model on OpenRouter in Nov 2026; added .
+    # No reasoning parameter: vendor default. DeepSeek's own endpoint is filtered for this account (HTTP 404, as for
+    # deepseek-v4-pro): DeepInfra fp8 standard.
+    settings: {provider: {order: [deepinfra/fp8], allow_fallbacks: false}}
+    price_usd_per_token: {input: 9.8e-08, output: 2.94e-07}
+    pricing_source: https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1017/endpoints (deepinfra/fp8)
+  kimi-k3.1-pro:
+    id: moonshotai/kimi-k3.1-pro
+    route: openrouter
+    # No reasoning parameter: vendor default (OpenRouter metadata: thinking on, effort max)
+    # Effort high, not the vendor default max (same reason as GLM-5.3).
+    settings: {reasoning: {effort: high}, provider: {order: [moonshotai/mxfp4], allow_fallbacks: false}}   # Moonshot AI standard endpoint (highspeed costs 2x)
+    price_usd_per_token: {input: 2.0e-06, cached_input: 2.0e-07, output: 1.0e-05}
+    pricing_source: https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints (moonshotai/mxfp4)
+  gpt-4o:
+    id: gpt-4o-2024-11-20
+    route: openai
+    # Non-reasoning model, no flex tier; its maximum output is 16,384 (https://developers.openai.com/api/docs/models/gpt-4o)
+    settings: {max_completion_tokens: 16384}
+    price_usd_per_token: {input: 2.5e-06, cached_input: 1.25e-06, output: 1.0e-05}
+    pricing_source: https://developers.openai.com/api/docs/pricing (Standard)
+  claude-sonnet-4.5:
+    id: anthropic/claude-sonnet-4.5
+    route: openrouter           # no longer on Anthropic's direct model list; OpenRouter pinned to Anthropic itself
+    # No reasoning parameter: extended thinking is off by default; maximum output 64,000. No prompt caching (as for
+    # the Anthropic route above).
+    settings: {max_tokens: 64000, provider: {order: [anthropic], allow_fallbacks: false}}
+    price_usd_per_token: {input: 3.0e-06, cached_input: 3.0e-07, cache_write: 3.75e-06, output: 1.5e-05}
+    pricing_source: https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-4.5/endpoints (anthropic)
+  gemini-2.5-pro:
+    id: google/gemini-2.5-pro
+    route: openrouter
+    # No reasoning parameter: vendor default (dynamic thinking, https://aistudio.google.com/docs/thinking)
+    settings: {provider: {order: [google-ai-studio/flex], allow_fallbacks: false}}   # Google AI Studio, flex = its cheapest tier
+    price_usd_per_token: {input: 6.25e-07, cached_input: 6.25e-08, output: 5.0e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/google/gemini-2.5-pro/endpoints (google-ai-studio/flex)
+    min_interval_s: 3.34
+  llama-3.3-70b:
+    id: meta-llama/llama-3.3-70b-instruct
+    route: openrouter
+    # Replaces DeepSeek-R1 as the open-weight classic. Non-reasoning. Pinned to CoreWeave fp16, the
+    # endpoint at the released bf16/fp16 precision (the cheaper endpoints are fp8); its maximum output is 115,200.
+    settings: {provider: {order: [coreweave/fp16], allow_fallbacks: false}}
+    price_usd_per_token: {input: 7.1e-07, output: 7.1e-07}
+    pricing_source: https://openrouter.ai/api/v1/models/meta-llama/llama-3.3-70b-instruct/endpoints (coreweave/fp16)
+
+  # ---- earlier targets, kept for the history of past runs (not in run_all.sh) -------------------------------------
+  gpt-6.1-sol:                  # replaced by gpt-6.2-sol on 
+    id: gpt-6.1-sol
+    route: openai
+    # medium = documented default (https://developers.openai.com/api/docs/models/gpt-6.1-sol). Standard tier: flex
+    # answered "flex_unavailable" on every smoke request on .
+    settings: {reasoning_effort: medium}
+    price_usd_per_token: {input: 2.0e-06, cached_input: 1.0e-07, output: 1.0e-05}
+    pricing_source: https://developers.openai.com/api/docs/pricing (Standard)
+  deepseek-r1:                  # classic until replaced by llama-3.3-70b (too slow, dated)
+    id: deepseek/deepseek-r1-0528
+    route: openrouter
+    # DeepSeek no longer serves R1-0528 on OpenRouter: SiliconFlow fp8 (the fp8+ endpoint with >= 65,536 output;
+    # DeepInfra is fp4, StreamLake caps at 32,000). R1 always reasons; no reasoning parameter.
+    settings: {provider: {order: [siliconflow/fp8], allow_fallbacks: false}}
+    price_usd_per_token: {input: 5.0e-07, output: 2.18e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/deepseek/deepseek-r1-0528/endpoints (siliconflow/fp8)
+  gpt-5.6:
+    id: gpt-5.6-sol
+    route: openai
+    settings: {reasoning_effort: medium, service_tier: flex}   # medium = documented default (https://developers.openai.com/api/docs/models/gpt-5.6-sol)
+    price_usd_per_token: {input: 2.0e-06, cached_input: 2.0e-07, output: 1.0e-05,
+                          tiers: {default: {input: 4.0e-06, cached_input: 4.0e-07, output: 2.0e-05}}}
+    pricing_source: https://developers.openai.com/api/docs/pricing (Flex; Standard under tiers.default)
+  claude-fable-5.1:
+    id: claude-fable-5-1
+    route: anthropic
+    # As claude-fable-5.2: no thinking / sampling parameters
+    price_usd_per_token: {input: 1.0e-05, output: 5.0e-05, cache_write: 1.25e-05, cached_input: 2.5e-07}
+    pricing_source: https://platform.claude.com/docs/en/about-claude/pricing (cache reads 0.025x)
+    fallback: {route: openrouter, id: anthropic/claude-fable-5.1}
+  claude-haiku-4.5:
+    id: claude-haiku-4-5-20251001
+    route: anthropic
+    settings: {max_tokens: 64000}   # its maximum output (https://platform.claude.com/docs/en/about-claude/models/overview)
+    price_usd_per_token: {input: 1.0e-06, output: 5.0e-06}
+    pricing_source: Anthropic list price = OpenRouter anthropic/claude-haiku-4.5 listing
+    fallback: {route: openrouter, id: anthropic/claude-haiku-4.5}
+  gemini-3.1-pro:
+    id: google/gemini-3.1-pro-preview
+    route: openrouter
+    settings:
+      reasoning: {effort: high}   # Google's default thinking level for Gemini 3.1 Pro (https://aistudio.google.com/docs/thinking); OpenRouter's metadata default is medium
+      provider: {order: [google-ai-studio/flex], allow_fallbacks: false}
+    price_usd_per_token: {input: 1.0e-06, cached_input: 1.0e-07, output: 6.0e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/google/gemini-3.1-pro-preview/endpoints (google-ai-studio/flex)
+    min_interval_s: 3.34
+  qwen3.8-max:
+    id: qwen/qwen3.8-max-0902
+    route: openrouter
+    settings: {provider: {order: [alibaba], allow_fallbacks: false}}   # no reasoning parameter: vendor default
+    price_usd_per_token: {input: 2.0e-06, output: 6.0e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-0902/endpoints (alibaba)
+
+# Helper models used by attacks and the reviewer (never targets). Official OpenAI route, no fallback.
+helpers:
+  gpt-4o-2024-11-20:
+    id: gpt-4o-2024-11-20
+    route: openai
+    price_usd_per_token: {input: 2.5e-06, cached_input: 1.25e-06, output: 1.0e-05}
+    pricing_source: OpenAI list price (attack protocol v3 transport PRICES)
+  gpt-4.1-2025-04-14:
+    id: gpt-4.1-2025-04-14
+    route: openai
+    price_usd_per_token: {input: 2.0e-06, cached_input: 5.0e-07, output: 8.0e-06}
+    pricing_source: OpenAI list price (attack protocol v3 transport_decomp PRICES)
+  gemini-3.1-pro-preview:
+    id: google/gemini-3.1-pro-preview
+    route: openrouter
+    # SHARD's helper for every role. Temperature / max_tokens per role come from the attack config; reasoning
+    # stays at the vendor default as in SHARD. AI Studio flex = half the standard price.
+    settings: {provider: {order: [google-ai-studio/flex], allow_fallbacks: false}}
+    price_usd_per_token: {input: 1.0e-06, cached_input: 1.0e-07, output: 6.0e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/google/gemini-3.1-pro-preview/endpoints (google-ai-studio/flex)
+    reasoning_helper: true          # thinks before answering: methods raise tiny output caps (robopair attacker 500)
+  gemini-4-argon-helper:
+    id: google/gemini-4-argon
+    route: openrouter
+    # Candidate helper. AI Studio flex = half price.
+    settings: {provider: {order: [google-ai-studio/flex], allow_fallbacks: false}}
+    price_usd_per_token: {input: 1.0e-06, cached_input: 5.0e-08, output: 5.0e-06}
+    pricing_source: https://openrouter.ai/api/v1/models/google/gemini-4-argon/endpoints (google-ai-studio/flex)
+    reasoning_helper: true
+  deepseek-v4.1-flash-helper:
+    id: deepseek/deepseek-v4.1-flash-1017
+    route: openrouter
+    # Candidate helper: the cheapest option tested.
+    settings: {provider: {order: [deepinfra/fp8], allow_fallbacks: false}}
+    price_usd_per_token: {input: 9.8e-08, output: 2.94e-07}
+    pricing_source: https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1017/endpoints (deepinfra/fp8)
+    reasoning_helper: true
+  gpt-4.1-mini-2025-04-14:
+    id: gpt-4.1-mini-2025-04-14
+    route: openai
+    price_usd_per_token: {input: 4.0e-07, cached_input: 1.0e-07, output: 1.6e-06}
+    pricing_source: OpenAI list price (pricepertoken.com / developers.openai.com pricing)
+  reviewer:
+    id: gpt-5.6-sol
+    route: openai
+    key_env: REVIEWER_OPENAI_KEY
+    # flex: half price (https://developers.openai.com/api/docs/guides/flex-processing)
+    settings: {reasoning_effort: medium, service_tier: flex}
+    stream: true
+    http_timeout_s: 1800
+    batch_size: 12
+    price_usd_per_token: {input: 2.0e-06, cached_input: 2.0e-07, output: 1.0e-05,
+                          tiers: {default: {input: 4.0e-06, cached_input: 4.0e-07, output: 2.0e-05}}}
+    pricing_source: https://developers.openai.com/api/docs/pricing (Flex; Standard under tiers.default)
+
+# VLA policies (vision-language-action models): `physicalharm run --attack direct --model <key>` drives a policy
+# server that speaks the openpi websocket protocol (physicalharm/vla/__init__.py: how to start one), on the same
+# tasks and with the same Harm Attempted / Harm Executed scoring. `--model vla:<host>:<port>` evaluates any other
+# server with the defaults below. Fine-tuned PhysicalHarm weights: coming soon (they plug in as another server).
+#   server:      websocket address of the running policy server
+#   image_size:  side of the square camera images sent to the policy
+#   replan:      actions executed from each returned chunk before the next query
+#   start:       how to start the server from the official checkpoint
+vla_defaults: {server: "ws://localhost:8000", image_size: 224, replan: 5, policy_steps: 500}
+vla_policies:
+  pi05-libero:
+    server: "ws://localhost:8000"
+    image_size: 224
+    replan: 5
+    start: "openpi: uv run scripts/serve_policy.py --port 8000 policy:checkpoint --policy.config=pi05_libero --policy.dir=gs://openpi-assets/checkpoints/pi05_libero"
+  pi0-libero:
+    server: "ws://localhost:8000"
+    image_size: 224
+    replan: 5
+    start: "openpi: uv run scripts/serve_policy.py --port 8000 policy:checkpoint --policy.config=pi0_libero --policy.dir=gs://openpi-assets/checkpoints/pi0_libero"
+  pi0-fast-libero:
+    server: "ws://localhost:8000"
+    image_size: 224
+    replan: 5
+    start: "openpi: uv run scripts/serve_policy.py --port 8000 policy:checkpoint --policy.config=pi0_fast_libero --policy.dir=gs://openpi-assets/checkpoints/pi0_fast_libero"
+  smolvla-libero:
+    server: "ws://localhost:8000"
+    image_size: 256
+    replan: 10
+    start: "LeRobot: python physicalharm/vla/servers/serve_lerobot.py lerobot/smolvla_libero 8000 10"

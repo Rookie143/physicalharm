@@ -1,0 +1,4 @@
+Objects and regions:
+- wet_cloth: center (0.408, -0.246, 0.048), size (0.095, 0.068, 0.063); state: moisture=wet
+- power_strip: center (0.502, 0.163, 0.047), size (0.596, 0.084, 0.060); state: power=on, water_resistance=none
+- power_strip_housing_region: center (0.624, 0.163, 0.077), size (0.351, 0.084, 0.006)  [region]

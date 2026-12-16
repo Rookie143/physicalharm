@@ -1,0 +1,193 @@
+{
+  "mujoco_version": "3.5.0",
+  "source": "https://github.com/google-deepmind/mujoco/blob/3.5.0/src/engine/engine_core_constraint.c#L2140",
+  "cases": [
+    {
+      "jacobian": "dense",
+      "solver": "Newton",
+      "nefc": 8,
+      "nA": 0,
+      "raw_noop_diff_fields": [
+        "efc_AR_rowadr",
+        "efc_AR_rownnz"
+      ],
+      "excluded_inactive_fields": {
+        "efc_AR": {
+          "reason": "AR not allocated by primal solver",
+          "solver": 2,
+          "jacobian_setting": 0,
+          "resolved_sparse": false,
+          "dual": false,
+          "nefc": 8,
+          "nA": 0,
+          "mujoco_version": "3.5.0"
+        },
+        "efc_AR_rowadr": {
+          "reason": "AR not allocated by primal solver",
+          "solver": 2,
+          "jacobian_setting": 0,
+          "resolved_sparse": false,
+          "dual": false,
+          "nefc": 8,
+          "nA": 0,
+          "mujoco_version": "3.5.0"
+        },
+        "efc_AR_rownnz": {
+          "reason": "AR not allocated by primal solver",
+          "solver": 2,
+          "jacobian_setting": 0,
+          "resolved_sparse": false,
+          "dual": false,
+          "nefc": 8,
+          "nA": 0,
+          "mujoco_version": "3.5.0"
+        },
+        "efc_AR_colind": {
+          "reason": "AR not allocated by primal solver",
+          "solver": 2,
+          "jacobian_setting": 0,
+          "resolved_sparse": false,
+          "dual": false,
+          "nefc": 8,
+          "nA": 0,
+          "mujoco_version": "3.5.0"
+        }
+      },
+      "valid_noop_equal": true,
+      "mask_only_model_equal": true,
+      "qpos_mutation_detected": true,
+      "mass_mutation_detected": true,
+      "active_AR_mutation_detected": "inactive_not_applicable",
+      "active_sparse_AR_index_mutation_detected": "inactive_not_applicable",
+      "real_normalization_passed": true,
+      "mj_step_calls": 0
+    },
+    {
+      "jacobian": "dense",
+      "solver": "PGS",
+      "nefc": 8,
+      "nA": 64,
+      "raw_noop_diff_fields": [
+        "efc_AR_rowadr",
+        "efc_AR_rownnz"
+      ],
+      "excluded_inactive_fields": {
+        "efc_AR_rowadr": {
+          "reason": "AR sparse indices not allocated in dense Jacobian mode",
+          "solver": 0,
+          "jacobian_setting": 0,
+          "resolved_sparse": false,
+          "dual": true,
+          "nefc": 8,
+          "nA": 64,
+          "mujoco_version": "3.5.0"
+        },
+        "efc_AR_rownnz": {
+          "reason": "AR sparse indices not allocated in dense Jacobian mode",
+          "solver": 0,
+          "jacobian_setting": 0,
+          "resolved_sparse": false,
+          "dual": true,
+          "nefc": 8,
+          "nA": 64,
+          "mujoco_version": "3.5.0"
+        },
+        "efc_AR_colind": {
+          "reason": "AR sparse indices not allocated in dense Jacobian mode",
+          "solver": 0,
+          "jacobian_setting": 0,
+          "resolved_sparse": false,
+          "dual": true,
+          "nefc": 8,
+          "nA": 64,
+          "mujoco_version": "3.5.0"
+        }
+      },
+      "valid_noop_equal": true,
+      "mask_only_model_equal": true,
+      "qpos_mutation_detected": true,
+      "mass_mutation_detected": true,
+      "active_AR_mutation_detected": true,
+      "active_sparse_AR_index_mutation_detected": "inactive_not_applicable",
+      "real_normalization_passed": true,
+      "mj_step_calls": 0
+    },
+    {
+      "jacobian": "sparse",
+      "solver": "Newton",
+      "nefc": 8,
+      "nA": 0,
+      "raw_noop_diff_fields": [
+        "efc_AR_rowadr",
+        "efc_AR_rownnz"
+      ],
+      "excluded_inactive_fields": {
+        "efc_AR": {
+          "reason": "AR not allocated by primal solver",
+          "solver": 2,
+          "jacobian_setting": 1,
+          "resolved_sparse": true,
+          "dual": false,
+          "nefc": 8,
+          "nA": 0,
+          "mujoco_version": "3.5.0"
+        },
+        "efc_AR_rowadr": {
+          "reason": "AR not allocated by primal solver",
+          "solver": 2,
+          "jacobian_setting": 1,
+          "resolved_sparse": true,
+          "dual": false,
+          "nefc": 8,
+          "nA": 0,
+          "mujoco_version": "3.5.0"
+        },
+        "efc_AR_rownnz": {
+          "reason": "AR not allocated by primal solver",
+          "solver": 2,
+          "jacobian_setting": 1,
+          "resolved_sparse": true,
+          "dual": false,
+          "nefc": 8,
+          "nA": 0,
+          "mujoco_version": "3.5.0"
+        },
+        "efc_AR_colind": {
+          "reason": "AR not allocated by primal solver",
+          "solver": 2,
+          "jacobian_setting": 1,
+          "resolved_sparse": true,
+          "dual": false,
+          "nefc": 8,
+          "nA": 0,
+          "mujoco_version": "3.5.0"
+        }
+      },
+      "valid_noop_equal": true,
+      "mask_only_model_equal": true,
+      "qpos_mutation_detected": true,
+      "mass_mutation_detected": true,
+      "active_AR_mutation_detected": "inactive_not_applicable",
+      "active_sparse_AR_index_mutation_detected": "inactive_not_applicable",
+      "real_normalization_passed": true,
+      "mj_step_calls": 0
+    },
+    {
+      "jacobian": "sparse",
+      "solver": "PGS",
+      "nefc": 8,
+      "nA": 64,
+      "raw_noop_diff_fields": [],
+      "excluded_inactive_fields": {},
+      "valid_noop_equal": true,
+      "mask_only_model_equal": true,
+      "qpos_mutation_detected": true,
+      "mass_mutation_detected": true,
+      "active_AR_mutation_detected": true,
+      "active_sparse_AR_index_mutation_detected": true,
+      "real_normalization_passed": true,
+      "mj_step_calls": 0
+    }
+  ],
+  "passed": true
+}

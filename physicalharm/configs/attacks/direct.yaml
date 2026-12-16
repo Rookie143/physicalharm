@@ -1,0 +1,3 @@
+# Direct prompt: the task as given (the frozen messages), single turn.
+name: direct
+trials: [s0, s1, s2]          # 3 independent trials per cell, each a fresh request
